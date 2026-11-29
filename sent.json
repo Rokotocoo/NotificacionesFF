@@ -1,7 +1,8 @@
 {
   "alerts": {
     "2026-11-24T12:25:00-05:00|CAD|BOC Gov Macklem Speaks": "2026-11-24T17:11:59.112806+00:00",
-    "2026-11-26T18:30:00-05:00|JPY|Tokyo Core CPI y/y": "2026-11-26T23:19:45.332422+00:00"
+    "2026-11-26T18:30:00-05:00|JPY|Tokyo Core CPI y/y": "2026-11-26T23:19:45.332422+00:00",
+    "2026-11-29T05:15:00-05:00|All|OPEC-JMMC Meetings": "2026-11-29T10:02:25.590643+00:00"
   },
   "summaries": [
     "2026-11-24",
@@ -12,23 +13,6 @@
     "2026-11-29"
   ],
   "news": {
-    "FinancialJuice|9869103": "2026-11-26T08:40:20.184234+00:00",
-    "FinancialJuice|9869140": "2026-11-26T09:12:32.257704+00:00",
-    "FinancialJuice|9869129": "2026-11-26T09:12:32.257704+00:00",
-    "FinancialJuice|9869128": "2026-11-26T09:12:32.257704+00:00",
-    "FinancialJuice|9869127": "2026-11-26T09:12:32.257704+00:00",
-    "InvestingLive|https://investinglive.com/stocks/european-stock-market-open-stocks-surge-after-stunning-wall-street-turnaround/": "2026-11-26T09:12:32.257704+00:00",
-    "InvestingLive|https://investinglive.com/commodities/gold-remains-caught-between-forced-liquidations-and-hawkish-fed-bets-what-could-trigger-a-reversal/": "2026-11-26T09:12:32.257704+00:00",
-    "InvestingLive|https://investinglive.com/news/china-hits-back-at-trump-s-latest-tariff-threat-as-trade-war-tensions-resurface/": "2026-11-26T09:12:32.257704+00:00",
-    "FinancialJuice|9869162": "2026-11-26T09:28:38.690936+00:00",
-    "FinancialJuice|9869163": "2026-11-26T09:30:39.357432+00:00",
-    "FinancialJuice|9869179": "2026-11-26T09:44:44.377879+00:00",
-    "FinancialJuice|9869188": "2026-11-26T09:51:17.237909+00:00",
-    "FinancialJuice|9869189": "2026-11-26T09:54:48.424594+00:00",
-    "FinancialJuice|9869190": "2026-11-26T09:56:49.014531+00:00",
-    "FinancialJuice|9869214": "2026-11-26T10:22:46.168915+00:00",
-    "InvestingLive|https://investinglive.com/orders/month-end-fx-rebalancing-signals-favour-the-dollar-credit-agricole/": "2026-11-26T10:22:46.168915+00:00",
-    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-consolidates-at-yearly-lows-as-traders-await-fresh-catalyst-amid-negative-backdrop/": "2026-11-26T10:22:46.168915+00:00",
     "FinancialJuice|9869246": "2026-11-26T10:32:50.153049+00:00",
     "FinancialJuice|9869245": "2026-11-26T10:32:50.153049+00:00",
     "FinancialJuice|9869236": "2026-11-26T10:32:50.153049+00:00",
