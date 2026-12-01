@@ -7,7 +7,9 @@
     "2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks": "2026-11-30T00:50:36.245291+00:00",
     "2026-11-30T02:29:00-05:00|EUR|German Prelim CPI m/m": "2026-11-30T07:14:20.986216+00:00",
     "2026-11-30T09:30:00-05:00|EUR|ECB President Lagarde Speaks": "2026-11-30T14:20:00.850210+00:00",
-    "2026-11-30T11:30:00-05:00|EUR|ECB President Lagarde Speaks": "2026-11-30T16:15:48.218934+00:00"
+    "2026-11-30T11:30:00-05:00|EUR|ECB President Lagarde Speaks": "2026-11-30T16:15:48.218934+00:00",
+    "2026-12-01T05:00:00-05:00|EUR|Core CPI Flash Estimate y/y": "2026-12-01T09:46:15.683348+00:00",
+    "2026-12-01T05:00:00-05:00|EUR|CPI Flash Estimate y/y": "2026-12-01T09:46:15.683348+00:00"
   },
   "summaries": [
     "2026-11-24",
@@ -20,11 +22,6 @@
     "2026-12-01"
   ],
   "news": {
-    "FinancialJuice|9871311": "2026-11-28T07:50:48.762103+00:00",
-    "FinancialJuice|9871312": "2026-11-28T07:51:18.904983+00:00",
-    "FinancialJuice|9871313": "2026-11-28T07:52:49.413352+00:00",
-    "FinancialJuice|9871314": "2026-11-28T08:14:57.626231+00:00",
-    "FinancialJuice|9871319": "2026-11-28T08:17:28.575516+00:00",
     "FinancialJuice|9871333": "2026-11-28T10:07:57.218135+00:00",
     "FinancialJuice|9871361": "2026-11-28T11:47:48.662121+00:00",
     "FinancialJuice|9871412": "2026-11-28T13:59:35.815794+00:00",
@@ -507,7 +504,38 @@
     "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-1-december-10am-new-york-cut/": "2026-12-01T06:35:30.627765+00:00",
     "InvestingLive|https://investinglive.com/commodities/bitcoin-analysis-sellers-are-losing-ground-is-a-bottom-forming/": "2026-12-01T07:02:40.822937+00:00",
     "FinancialJuice|9874060": "2026-12-01T07:03:41.027553+00:00",
-    "FinancialJuice|9874061": "2026-12-01T07:10:12.746771+00:00"
+    "FinancialJuice|9874061": "2026-12-01T07:10:12.746771+00:00",
+    "FinancialJuice|9874194": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874193": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874192": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874168": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874160": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874157": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874156": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874155": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874154": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874153": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874152": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874151": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874150": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874149": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874148": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874147": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874129": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874128": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874127": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874126": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874111": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874091": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874081": "2026-12-01T09:05:59.369016+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/rba-governor-bullock-sees-significant-growth-slowdown-as-markets-expect-two-rate-cuts-in-2027/": "2026-12-01T09:05:59.369016+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-remains-rangebound-near-recent-lows-amid-lack-of-catalysts-as-traders-await-us-data-and-fed-decision/": "2026-12-01T09:05:59.369016+00:00",
+    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-97/": "2026-12-01T09:05:59.369016+00:00",
+    "FinancialJuice|9874196": "2026-12-01T09:06:30.144567+00:00",
+    "FinancialJuice|9874195": "2026-12-01T09:06:30.144567+00:00",
+    "FinancialJuice|9874234": "2026-12-01T09:19:35.262707+00:00",
+    "FinancialJuice|9874235": "2026-12-01T09:31:40.399990+00:00",
+    "FinancialJuice|9874264": "2026-12-01T09:51:48.033774+00:00"
   },
   "news_seeded": true
 }
