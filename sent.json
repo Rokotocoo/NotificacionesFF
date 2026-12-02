@@ -1,6 +1,5 @@
 {
   "alerts": {
-    "2026-11-24T12:25:00-05:00|CAD|BOC Gov Macklem Speaks": "2026-11-24T17:11:59.112806+00:00",
     "2026-11-26T18:30:00-05:00|JPY|Tokyo Core CPI y/y": "2026-11-26T23:19:45.332422+00:00",
     "2026-11-29T05:15:00-05:00|All|OPEC-JMMC Meetings": "2026-11-29T10:02:25.590643+00:00",
     "2026-11-29T06:15:00-05:00|All|OPEC Meetings": "2026-11-29T11:00:29.762338+00:00",
@@ -25,9 +24,6 @@
     "2026-12-02"
   ],
   "news": {
-    "FinancialJuice|9871786": "2026-11-29T17:35:04.834964+00:00",
-    "FinancialJuice|9871785": "2026-11-29T17:35:04.834964+00:00",
-    "FinancialJuice|9871798": "2026-11-29T18:06:45.599040+00:00",
     "FinancialJuice|9871818": "2026-11-29T19:15:10.254125+00:00",
     "FinancialJuice|9871815": "2026-11-29T19:15:10.254125+00:00",
     "FinancialJuice|9871851": "2026-11-29T20:55:15.191008+00:00",
@@ -1033,7 +1029,35 @@
     "FinancialJuice|9876666": "2026-12-02T16:33:44.828532+00:00",
     "FinancialJuice|9876684": "2026-12-02T16:34:15.230371+00:00",
     "FinancialJuice|9876686": "2026-12-02T16:35:46.290231+00:00",
-    "FinancialJuice|9876685": "2026-12-02T16:35:46.290231+00:00"
+    "FinancialJuice|9876685": "2026-12-02T16:35:46.290231+00:00",
+    "FinancialJuice|9876760": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876759": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876758": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876757": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876756": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876755": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876738": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876722": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876706": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876705": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876704": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876702": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876688": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876687": "2026-12-02T17:38:30.805717+00:00",
+    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoins-technical-update-bitcoin-s-technical-song-remains-the-same-as-buyers-and-sellers-trade-inside-the-red-box/": "2026-12-02T17:38:30.805717+00:00",
+    "InvestingLive|https://investinglive.com/commodities/eia-weekly-crude-oil-inventories-3288k-vs-363k-expected/": "2026-12-02T17:38:30.805717+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/ecb-s-lane-i-believe-it-would-be-wise-to-raise-interest-rates-at-the-next-meeting/": "2026-12-02T17:38:30.805717+00:00",
+    "FinancialJuice|9876767": "2026-12-02T17:46:35.252085+00:00",
+    "FinancialJuice|9876768": "2026-12-02T17:47:05.583689+00:00",
+    "FinancialJuice|9876769": "2026-12-02T17:48:36.282574+00:00",
+    "FinancialJuice|9876773": "2026-12-02T17:50:37.529212+00:00",
+    "FinancialJuice|9876774": "2026-12-02T17:57:10.469305+00:00",
+    "FinancialJuice|9876775": "2026-12-02T17:58:41.115186+00:00",
+    "FinancialJuice|9876776": "2026-12-02T18:00:42.385658+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/ecb-s-incoming-president-de-cos-sees-no-need-for-a-forceful-response-at-this-stage/": "2026-12-02T18:01:13.196322+00:00",
+    "InvestingLive|https://investinglive.com/stocks/european-stocks-rally-as-the-dax-and-ibex-reclaim-their-100-day-moving-averages/": "2026-12-02T18:02:13.727178+00:00",
+    "FinancialJuice|9876797": "2026-12-02T18:04:45.161277+00:00",
+    "FinancialJuice|9876796": "2026-12-02T18:04:45.161277+00:00"
   },
   "news_seeded": true
 }
