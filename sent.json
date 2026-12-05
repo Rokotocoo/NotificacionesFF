@@ -20,7 +20,6 @@
     "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations": "2026-12-04T14:45:55.520670+00:00"
   },
   "summaries": [
-    "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
@@ -29,35 +28,10 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "news": {
-    "FinancialJuice|9875866": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875858": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875857": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875856": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875855": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875854": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875853": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875852": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875851": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875850": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875849": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875848": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875847": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875846": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875845": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875844": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875843": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875813": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875806": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875805": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875804": "2026-12-02T06:54:17.116631+00:00",
-    "FinancialJuice|9875792": "2026-12-02T06:54:17.116631+00:00",
-    "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-2-december-10am-new-york-cut/": "2026-12-02T06:54:17.116631+00:00",
-    "InvestingLive|https://investinglive.com/news/investinglive-asia-pacific-session-wrap-rising-yields-put-wall-street-s-recovery-to-the-test/": "2026-12-02T06:54:17.116631+00:00",
-    "InvestingLive|https://investinglive.com/news/japan-may-be-ready-to-turn-the-page-on-deflation-government-adviser-suggests/": "2026-12-02T06:54:17.116631+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/boj-policymaker-tamura-hints-at-faster-rate-hikes-keeps-december-in-focus/": "2026-12-02T06:54:47.923771+00:00",
     "FinancialJuice|9875886": "2026-12-02T07:17:55.858235+00:00",
     "FinancialJuice|9875900": "2026-12-02T07:31:30.358436+00:00",
     "FinancialJuice|9875899": "2026-12-02T07:36:01.587562+00:00",
@@ -1177,7 +1151,10 @@
     "FinancialJuice|9881236": "2026-12-05T04:18:46.577666+00:00",
     "FinancialJuice|9881235": "2026-12-05T04:18:46.577666+00:00",
     "FinancialJuice|9881234": "2026-12-05T04:18:46.577666+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/bank-of-korea-signals-more-hikes-as-15-of-21-rate-projections-sit-above-3-25/": "2026-12-05T04:49:36.945646+00:00"
+    "InvestingLive|https://investinglive.com/central-banks/bank-of-korea-signals-more-hikes-as-15-of-21-rate-projections-sit-above-3-25/": "2026-12-05T04:49:36.945646+00:00",
+    "FinancialJuice|9881285": "2026-12-05T06:41:01.051322+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/boj-policymaker-tamura-hints-at-faster-rate-hikes-keeps-december-in-focus/": "2026-12-05T06:55:34.722485+00:00",
+    "FinancialJuice|9881290": "2026-12-05T07:02:36.938431+00:00"
   },
   "news_seeded": true
 }
