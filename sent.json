@@ -32,20 +32,6 @@
     "2026-12-05"
   ],
   "news": {
-    "FinancialJuice|9877043": "2026-12-02T21:40:50.150737+00:00",
-    "FinancialJuice|9877044": "2026-12-02T21:42:51.028861+00:00",
-    "FinancialJuice|9877054": "2026-12-02T21:54:55.998658+00:00",
-    "FinancialJuice|9877053": "2026-12-02T21:54:55.998658+00:00",
-    "FinancialJuice|9877055": "2026-12-02T22:01:00.376172+00:00",
-    "InvestingLive|https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/": "2026-12-02T22:03:01.310605+00:00",
-    "InvestingLive|https://investinglive.com/news/investinglive-americas-fx-news-wrap-2-dec-it-s-a-wrap-dow-rises-for-a-seventh-day-as-nasdaq-slips/": "2026-12-02T22:03:01.310605+00:00",
-    "FinancialJuice|9877056": "2026-12-02T22:06:32.716741+00:00",
-    "FinancialJuice|9877076": "2026-12-02T22:07:03.121925+00:00",
-    "FinancialJuice|9877077": "2026-12-02T22:16:37.336826+00:00",
-    "FinancialJuice|9877088": "2026-12-02T22:19:08.308536+00:00",
-    "FinancialJuice|9877118": "2026-12-02T23:18:03.988911+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/ecb-picks-spain-s-hernandez-de-cos-as-president-with-3-tests-waiting-from-day-one/": "2026-12-02T23:18:34.489440+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/tokyo-cpi-preview-core-inflation-seen-jumping-to-3-three-weeks-before-boj-decision/": "2026-12-02T23:18:34.489440+00:00",
     "FinancialJuice|9877152": "2026-12-02T23:41:45.015298+00:00",
     "FinancialJuice|9877153": "2026-12-02T23:43:46.152325+00:00",
     "FinancialJuice|9877168": "2026-12-02T23:48:18.194095+00:00",
@@ -999,7 +985,9 @@
     "InvestingLive|https://investinglive.com/central-banks/ecb-s-lane-i-believe-it-would-be-wise-to-raise-interest-rates-at-the-next-meeting/": "2026-12-05T17:39:04.178397+00:00",
     "InvestingLive|https://investinglive.com/central-banks/ecb-s-incoming-president-de-cos-sees-no-need-for-a-forceful-response-at-this-stage/": "2026-12-05T18:02:11.452729+00:00",
     "FinancialJuice|9881623": "2026-12-05T18:05:42.624280+00:00",
-    "FinancialJuice|9881638": "2026-12-05T19:09:53.579377+00:00"
+    "FinancialJuice|9881638": "2026-12-05T19:09:53.579377+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/ecb-picks-spain-s-hernandez-de-cos-as-president-with-3-tests-waiting-from-day-one/": "2026-12-05T23:19:15.694572+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/tokyo-cpi-preview-core-inflation-seen-jumping-to-3-three-weeks-before-boj-decision/": "2026-12-05T23:19:15.694572+00:00"
   },
   "news_seeded": true
 }
