@@ -32,10 +32,6 @@
     "2026-12-05"
   ],
   "news": {
-    "FinancialJuice|9875886": "2026-12-02T07:17:55.858235+00:00",
-    "FinancialJuice|9875900": "2026-12-02T07:31:30.358436+00:00",
-    "FinancialJuice|9875899": "2026-12-02T07:36:01.587562+00:00",
-    "FinancialJuice|9875898": "2026-12-02T07:36:01.587562+00:00",
     "FinancialJuice|9876000": "2026-12-02T09:19:33.553882+00:00",
     "FinancialJuice|9875999": "2026-12-02T09:19:33.553882+00:00",
     "FinancialJuice|9875978": "2026-12-02T09:19:33.553882+00:00",
@@ -1154,7 +1150,11 @@
     "InvestingLive|https://investinglive.com/central-banks/bank-of-korea-signals-more-hikes-as-15-of-21-rate-projections-sit-above-3-25/": "2026-12-05T04:49:36.945646+00:00",
     "FinancialJuice|9881285": "2026-12-05T06:41:01.051322+00:00",
     "InvestingLive|https://investinglive.com/central-banks/boj-policymaker-tamura-hints-at-faster-rate-hikes-keeps-december-in-focus/": "2026-12-05T06:55:34.722485+00:00",
-    "FinancialJuice|9881290": "2026-12-05T07:02:36.938431+00:00"
+    "FinancialJuice|9881290": "2026-12-05T07:02:36.938431+00:00",
+    "FinancialJuice|9881300": "2026-12-05T07:39:01.709917+00:00",
+    "FinancialJuice|9881305": "2026-12-05T08:12:45.791124+00:00",
+    "FinancialJuice|9881306": "2026-12-05T08:14:46.629590+00:00",
+    "FinancialJuice|9881307": "2026-12-05T08:16:47.279971+00:00"
   },
   "news_seeded": true
 }
