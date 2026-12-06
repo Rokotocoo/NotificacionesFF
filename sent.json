@@ -20,7 +20,6 @@
     "2026-12-04T10:00:00-05:00|USD|Prelim UoM Inflation Expectations": "2026-12-04T14:45:55.520670+00:00"
   },
   "summaries": [
-    "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
@@ -29,7 +28,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "news": {
     "FinancialJuice|9877752": "2026-12-03T08:16:14.169063+00:00",
@@ -879,7 +879,8 @@
     "InvestingLive|https://investinglive.com/central-banks/aussie-upside-capped-as-jobless-rate-hits-4-9-and-the-rba-nears-its-peak-ocbc-says/": "2026-12-06T04:04:59.484220+00:00",
     "InvestingLive|https://investinglive.com/central-banks/warsh-s-2018-dilemma-returns-as-an-ai-stock-rout-meets-a-fed-bent-on-taming-inflation/": "2026-12-06T06:00:55.049191+00:00",
     "InvestingLive|https://investinglive.com/central-banks/boj-governor-ueda-says-that-his-comments-today-aren-t-intended-to-signal-anything-on-december-meeting/": "2026-12-06T06:03:26.335662+00:00",
-    "FinancialJuice|9881856": "2026-12-06T06:20:35.512136+00:00"
+    "FinancialJuice|9881856": "2026-12-06T06:20:35.512136+00:00",
+    "FinancialJuice|9881863": "2026-12-06T06:57:26.869104+00:00"
   },
   "news_seeded": true
 }
