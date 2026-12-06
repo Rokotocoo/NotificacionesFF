@@ -32,26 +32,6 @@
     "2026-12-05"
   ],
   "news": {
-    "FinancialJuice|9877453": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877451": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877445": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877444": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877443": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877432": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877431": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877421": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877420": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877419": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877405": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877384": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877383": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877382": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877381": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877380": "2026-12-03T03:47:21.207662+00:00",
-    "FinancialJuice|9877379": "2026-12-03T03:47:21.207662+00:00",
-    "InvestingLive|https://investinglive.com/news/just-one-more-hurdle-before-markets-face-the-us-jobs-report/": "2026-12-03T03:47:21.207662+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/imf-tells-rba-to-stand-ready-for-more-hikes-even-after-125bp-of-tightening-this-year/": "2026-12-03T03:47:51.715964+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7075-vs-estimate-at-6-6604/": "2026-12-03T03:47:51.715964+00:00",
     "InvestingLive|https://investinglive.com/central-banks/aussie-upside-capped-as-jobless-rate-hits-4-9-and-the-rba-nears-its-peak-ocbc-says/": "2026-12-03T04:04:01.426658+00:00",
     "FinancialJuice|9877478": "2026-12-03T04:16:39.075474+00:00",
     "FinancialJuice|9877492": "2026-12-03T04:29:18.114071+00:00",
@@ -945,7 +925,9 @@
     "InvestingLive|https://investinglive.com/central-banks/tokyo-cpi-preview-core-inflation-seen-jumping-to-3-three-weeks-before-boj-decision/": "2026-12-05T23:19:15.694572+00:00",
     "InvestingLive|https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/": "2026-12-06T01:13:57.321764+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6604-reuters-estimate/": "2026-12-06T01:13:57.321764+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/australia-s-12-investment-surge-the-biggest-since-2011-keeps-rba-hike-risk-alive-citi/": "2026-12-06T01:13:57.321764+00:00"
+    "InvestingLive|https://investinglive.com/central-banks/australia-s-12-investment-surge-the-biggest-since-2011-keeps-rba-hike-risk-alive-citi/": "2026-12-06T01:13:57.321764+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/imf-tells-rba-to-stand-ready-for-more-hikes-even-after-125bp-of-tightening-this-year/": "2026-12-06T03:48:22.995722+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7075-vs-estimate-at-6-6604/": "2026-12-06T03:48:22.995722+00:00"
   },
   "news_seeded": true
 }
