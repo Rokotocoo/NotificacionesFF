@@ -1,6 +1,5 @@
 {
   "alerts": {
-    "2026-11-29T05:15:00-05:00|All|OPEC-JMMC Meetings": "2026-11-29T10:02:25.590643+00:00",
     "2026-11-29T06:15:00-05:00|All|OPEC Meetings": "2026-11-29T11:00:29.762338+00:00",
     "2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks": "2026-11-30T00:50:36.245291+00:00",
     "2026-11-30T02:29:00-05:00|EUR|German Prelim CPI m/m": "2026-11-30T07:14:20.986216+00:00",
@@ -33,23 +32,6 @@
     "2026-12-07"
   ],
   "news": {
-    "FinancialJuice|9879840": "2026-12-04T09:48:55.839546+00:00",
-    "FinancialJuice|9879854": "2026-12-04T10:01:00.847556+00:00",
-    "FinancialJuice|9879852": "2026-12-04T10:01:00.847556+00:00",
-    "FinancialJuice|9879844": "2026-12-04T10:01:00.847556+00:00",
-    "FinancialJuice|9879843": "2026-12-04T10:01:00.847556+00:00",
-    "FinancialJuice|9879842": "2026-12-04T10:01:00.847556+00:00",
-    "FinancialJuice|9879841": "2026-12-04T10:01:00.847556+00:00",
-    "InvestingLive|https://investinglive.com/commodities/crude-oil-extends-decline-on-minor-de-escalation-signals-but-persistent-risks-could-keep-downside-limited/": "2026-12-04T10:01:00.847556+00:00",
-    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-selloff-deepens-as-quantum-scare-adds-to-an-already-negative-macro-backdrop-what-s-next/": "2026-12-04T10:01:00.847556+00:00",
-    "FinancialJuice|9879859": "2026-12-04T10:02:32.396894+00:00",
-    "FinancialJuice|9879858": "2026-12-04T10:02:32.396894+00:00",
-    "FinancialJuice|9879857": "2026-12-04T10:02:32.396894+00:00",
-    "FinancialJuice|9879856": "2026-12-04T10:02:32.396894+00:00",
-    "FinancialJuice|9879853": "2026-12-04T10:02:32.396894+00:00",
-    "FinancialJuice|9879855": "2026-12-04T10:02:32.396894+00:00",
-    "FinancialJuice|9879851": "2026-12-04T10:02:32.396894+00:00",
-    "FinancialJuice|9879895": "2026-12-04T10:23:11.793388+00:00",
     "FinancialJuice|9879959": "2026-12-04T11:28:01.175733+00:00",
     "FinancialJuice|9879958": "2026-12-04T11:28:01.175733+00:00",
     "InvestingLive|https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/": "2026-12-04T12:03:28.088236+00:00",
@@ -534,7 +516,15 @@
     "InvestingLive|https://investinglive.com/stocks/european-stock-market-open-a-tentative-start-as-tech-jitters-persist/": "2026-12-07T09:02:10.360261+00:00",
     "InvestingLive|https://investinglive.com/commodities/china-continues-its-relentless-gold-buying-spree-in-november/": "2026-12-07T09:02:10.360261+00:00",
     "InvestingLive|https://investinglive.com/central-banks/rba-governor-bullock-sees-significant-growth-slowdown-as-markets-expect-two-rate-cuts-in-2027/": "2026-12-07T09:07:12.070133+00:00",
-    "FinancialJuice|9882693": "2026-12-07T09:35:21.395833+00:00"
+    "FinancialJuice|9882693": "2026-12-07T09:35:21.395833+00:00",
+    "FinancialJuice|9882733": "2026-12-07T10:00:42.476035+00:00",
+    "InvestingLive|https://investinglive.com/forex/market-outlook-for-the-week-of-7th-11th-december/": "2026-12-07T10:02:43.149977+00:00",
+    "InvestingLive|https://investinglive.com/cryptocurrency/ethereum-rebounds-amid-broad-short-covering-from-deeply-oversold-levels-will-the-recovery-last/": "2026-12-07T10:02:43.149977+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-chart-of-the-day-is-the-stage-set-for-a-run-towards-4-000/": "2026-12-07T10:02:43.149977+00:00",
+    "FinancialJuice|9882732": "2026-12-07T10:06:44.572713+00:00",
+    "FinancialJuice|9882731": "2026-12-07T10:06:44.572713+00:00",
+    "FinancialJuice|9882789": "2026-12-07T10:44:58.294661+00:00",
+    "FinancialJuice|9882792": "2026-12-07T10:46:58.954815+00:00"
   },
   "news_seeded": true
 }
