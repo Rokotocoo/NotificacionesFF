@@ -32,10 +32,6 @@
     "2026-12-07"
   ],
   "news": {
-    "FinancialJuice|9880635": "2026-12-04T18:32:46.271578+00:00",
-    "FinancialJuice|9880634": "2026-12-04T18:32:46.271578+00:00",
-    "InvestingLive|https://investinglive.com/stocks/s-p-500-down-1-5-but-more-stocks-are-up-than-down/": "2026-12-04T19:05:28.162898+00:00",
-    "FinancialJuice|9880686": "2026-12-04T19:09:59.777901+00:00",
     "FinancialJuice|9880710": "2026-12-04T19:39:14.646176+00:00",
     "FinancialJuice|9880709": "2026-12-04T19:39:14.646176+00:00",
     "FinancialJuice|9880708": "2026-12-04T19:39:14.646176+00:00",
@@ -554,7 +550,21 @@
     "FinancialJuice|9883464": "2026-12-07T18:25:23.461177+00:00",
     "FinancialJuice|9883466": "2026-12-07T18:27:23.911557+00:00",
     "FinancialJuice|9883465": "2026-12-07T18:27:23.911557+00:00",
-    "FinancialJuice|9883467": "2026-12-07T18:28:54.610639+00:00"
+    "FinancialJuice|9883467": "2026-12-07T18:28:54.610639+00:00",
+    "FinancialJuice|9883486": "2026-12-07T18:42:52.726786+00:00",
+    "FinancialJuice|9883485": "2026-12-07T18:42:52.726786+00:00",
+    "FinancialJuice|9883484": "2026-12-07T18:42:52.726786+00:00",
+    "FinancialJuice|9883499": "2026-12-07T18:46:54.126941+00:00",
+    "FinancialJuice|9883498": "2026-12-07T18:46:54.126941+00:00",
+    "FinancialJuice|9883497": "2026-12-07T18:46:54.126941+00:00",
+    "FinancialJuice|9883505": "2026-12-07T19:02:59.701203+00:00",
+    "InvestingLive|https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/": "2026-12-07T19:02:59.701203+00:00",
+    "InvestingLive|https://investinglive.com/stocks/us-stocks-trade-near-session-lows-as-nasdaq-leads-the-selloff/": "2026-12-07T19:02:59.701203+00:00",
+    "InvestingLive|https://investinglive.com/commodities/the-bond-king-is-buying-gold-and-ubs-sees-a-return-to-5-000/": "2026-12-07T19:02:59.701203+00:00",
+    "FinancialJuice|9883541": "2026-12-07T19:31:09.363285+00:00",
+    "FinancialJuice|9883545": "2026-12-07T19:32:39.781100+00:00",
+    "FinancialJuice|9883544": "2026-12-07T19:32:39.781100+00:00",
+    "FinancialJuice|9883543": "2026-12-07T19:32:39.781100+00:00"
   },
   "news_seeded": true
 }
