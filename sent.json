@@ -31,9 +31,6 @@
     "2026-12-07"
   ],
   "news": {
-    "FinancialJuice|9881045": "2026-12-05T01:08:42.790922+00:00",
-    "FinancialJuice|9881044": "2026-12-05T01:08:42.790922+00:00",
-    "FinancialJuice|9881171": "2026-12-05T02:14:27.227267+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7096-vs-estimate-at-6-6655/": "2026-12-05T02:49:39.951282+00:00",
     "InvestingLive|https://investinglive.com/central-banks/boj-s-tamura-says-rates-must-reach-neutral-soon-still-sees-neutral-near-2/": "2026-12-05T02:49:39.951282+00:00",
     "InvestingLive|https://investinglive.com/central-banks/bank-of-korea-hikes-to-3-25-sees-4-1-growth-in-2027-as-chip-boom-drives-economy/": "2026-12-05T02:49:39.951282+00:00",
@@ -596,7 +593,19 @@
     "FinancialJuice|9883902": "2026-12-08T00:35:26.610099+00:00",
     "FinancialJuice|9883904": "2026-12-08T00:43:01.205877+00:00",
     "FinancialJuice|9883905": "2026-12-08T00:48:34.549774+00:00",
-    "FinancialJuice|9883917": "2026-12-08T01:01:31.617696+00:00"
+    "FinancialJuice|9883917": "2026-12-08T01:01:31.617696+00:00",
+    "FinancialJuice|9883942": "2026-12-08T01:31:36.289826+00:00",
+    "FinancialJuice|9883941": "2026-12-08T01:31:36.289826+00:00",
+    "FinancialJuice|9883930": "2026-12-08T01:31:36.289826+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/australian-business-conditions-plunge-to-11-weakest-outside-pandemic-since-2009/": "2026-12-08T01:31:36.289826+00:00",
+    "InvestingLive|https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/": "2026-12-08T01:31:36.289826+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6-reuters-estimate/": "2026-12-08T01:31:36.289826+00:00",
+    "InvestingLive|https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/": "2026-12-08T01:31:36.289826+00:00",
+    "InvestingLive|https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/": "2026-12-08T01:31:36.289826+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-and-silver-won-t-bottom-until-the-dollar-index-tops-110-says-strategist-garner/": "2026-12-08T02:05:25.708374+00:00",
+    "InvestingLive|https://investinglive.com/commodities/cyber-outages-push-citi-and-jpmorgan-clients-into-bars-not-paper-gold/": "2026-12-08T02:05:25.708374+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-central-rate-at-6-vs-estimate-at-6-6635/": "2026-12-08T02:05:25.708374+00:00",
+    "InvestingLive|https://investinglive.com/forex/bofa-says-buy-dollar-dips-sees-3-more-fed-hikes-and-a-6-euro-slide-on-french-risk/": "2026-12-08T02:05:25.708374+00:00"
   },
   "news_seeded": true
 }
