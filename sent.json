@@ -33,11 +33,6 @@
     "2026-12-08"
   ],
   "news": {
-    "FinancialJuice|9881346": "2026-12-05T09:01:49.867749+00:00",
-    "FinancialJuice|9881358": "2026-12-05T09:34:47.859390+00:00",
-    "FinancialJuice|9881368": "2026-12-05T09:53:28.128429+00:00",
-    "FinancialJuice|9881370": "2026-12-05T09:54:59.160474+00:00",
-    "FinancialJuice|9881369": "2026-12-05T09:54:59.160474+00:00",
     "FinancialJuice|9881376": "2026-12-05T10:08:36.099371+00:00",
     "FinancialJuice|9881375": "2026-12-05T10:08:36.099371+00:00",
     "FinancialJuice|9881377": "2026-12-05T10:10:37.227544+00:00",
@@ -728,7 +723,11 @@
     "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-102/": "2026-12-08T08:08:33.071411+00:00",
     "InvestingLive|https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october/": "2026-12-08T08:08:33.071411+00:00",
     "FinancialJuice|9884528": "2026-12-08T08:26:44.361629+00:00",
-    "FinancialJuice|9884527": "2026-12-08T08:26:44.361629+00:00"
+    "FinancialJuice|9884527": "2026-12-08T08:26:44.361629+00:00",
+    "InvestingLive|https://investinglive.com/stocks/european-stock-market-open-stocks-find-some-breathing-room-as-tech-jitters-ease/": "2026-12-08T09:12:53.652430+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-consolidates-around-recent-highs-as-traders-shift-their-focus-to-the-fomc-decision-what-s-next/": "2026-12-08T09:12:53.652430+00:00",
+    "InvestingLive|https://investinglive.com/education/winter-wonderland-challenge-brings-new-rewards-to-xlence/": "2026-12-08T10:01:42.945651+00:00",
+    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-rebounds-as-quantum-resistant-efforts-gain-momentum-is-this-the-start-of-a-bull-market/": "2026-12-08T10:01:42.945651+00:00"
   },
   "news_seeded": true
 }
