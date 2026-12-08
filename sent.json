@@ -33,16 +33,6 @@
     "2026-12-08"
   ],
   "news": {
-    "FinancialJuice|9881376": "2026-12-05T10:08:36.099371+00:00",
-    "FinancialJuice|9881375": "2026-12-05T10:08:36.099371+00:00",
-    "FinancialJuice|9881377": "2026-12-05T10:10:37.227544+00:00",
-    "FinancialJuice|9881378": "2026-12-05T10:16:40.700979+00:00",
-    "FinancialJuice|9881392": "2026-12-05T10:25:10.036455+00:00",
-    "FinancialJuice|9881391": "2026-12-05T10:25:10.036455+00:00",
-    "FinancialJuice|9881390": "2026-12-05T10:25:10.036455+00:00",
-    "FinancialJuice|9881389": "2026-12-05T10:25:10.036455+00:00",
-    "FinancialJuice|9881414": "2026-12-05T11:06:33.948724+00:00",
-    "FinancialJuice|9881413": "2026-12-05T11:06:33.948724+00:00",
     "FinancialJuice|9881427": "2026-12-05T11:32:58.084812+00:00",
     "FinancialJuice|9881441": "2026-12-05T12:00:36.640552+00:00",
     "FinancialJuice|9881446": "2026-12-05T12:04:37.946002+00:00",
@@ -727,7 +717,16 @@
     "InvestingLive|https://investinglive.com/stocks/european-stock-market-open-stocks-find-some-breathing-room-as-tech-jitters-ease/": "2026-12-08T09:12:53.652430+00:00",
     "InvestingLive|https://investinglive.com/commodities/gold-consolidates-around-recent-highs-as-traders-shift-their-focus-to-the-fomc-decision-what-s-next/": "2026-12-08T09:12:53.652430+00:00",
     "InvestingLive|https://investinglive.com/education/winter-wonderland-challenge-brings-new-rewards-to-xlence/": "2026-12-08T10:01:42.945651+00:00",
-    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-rebounds-as-quantum-resistant-efforts-gain-momentum-is-this-the-start-of-a-bull-market/": "2026-12-08T10:01:42.945651+00:00"
+    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-rebounds-as-quantum-resistant-efforts-gain-momentum-is-this-the-start-of-a-bull-market/": "2026-12-08T10:01:42.945651+00:00",
+    "FinancialJuice|9884651": "2026-12-08T10:21:50.873031+00:00",
+    "FinancialJuice|9884650": "2026-12-08T10:21:50.873031+00:00",
+    "FinancialJuice|9884649": "2026-12-08T10:21:50.873031+00:00",
+    "FinancialJuice|9884648": "2026-12-08T10:21:50.873031+00:00",
+    "FinancialJuice|9884647": "2026-12-08T10:21:50.873031+00:00",
+    "FinancialJuice|9884684": "2026-12-08T10:31:54.129570+00:00",
+    "FinancialJuice|9884683": "2026-12-08T10:31:54.129570+00:00",
+    "FinancialJuice|9884701": "2026-12-08T11:01:33.642182+00:00",
+    "InvestingLive|https://investinglive.com/commodities/crude-oil-falls-on-renewed-de-escalation-hopes-but-persistent-hormuz-tensions-keep-the-downside-limited/": "2026-12-08T11:02:03.795726+00:00"
   },
   "news_seeded": true
 }
