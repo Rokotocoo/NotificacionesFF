@@ -1,6 +1,5 @@
 {
   "alerts": {
-    "2026-11-29T20:05:00-05:00|JPY|BOJ Gov Ueda Speaks": "2026-11-30T00:50:36.245291+00:00",
     "2026-11-30T02:29:00-05:00|EUR|German Prelim CPI m/m": "2026-11-30T07:14:20.986216+00:00",
     "2026-11-30T09:30:00-05:00|EUR|ECB President Lagarde Speaks": "2026-11-30T14:20:00.850210+00:00",
     "2026-11-30T11:30:00-05:00|EUR|ECB President Lagarde Speaks": "2026-11-30T16:15:48.218934+00:00",
@@ -32,11 +31,6 @@
     "2026-12-07"
   ],
   "news": {
-    "FinancialJuice|9881021": "2026-12-05T00:43:30.205253+00:00",
-    "FinancialJuice|9881018": "2026-12-05T00:43:30.205253+00:00",
-    "FinancialJuice|9880996": "2026-12-05T00:43:30.205253+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/ai-s-debt-binge-is-becoming-a-bond-market-problem-south-africa-s-central-bank-warns/": "2026-12-05T00:44:00.752098+00:00",
-    "FinancialJuice|9881031": "2026-12-05T00:46:31.467849+00:00",
     "FinancialJuice|9881045": "2026-12-05T01:08:42.790922+00:00",
     "FinancialJuice|9881044": "2026-12-05T01:08:42.790922+00:00",
     "FinancialJuice|9881171": "2026-12-05T02:14:27.227267+00:00",
@@ -591,7 +585,18 @@
     "InvestingLive|https://investinglive.com/cryptocurrency/standard-chartered-calls-the-quantum-scare-a-bitcoin-problem-and-tips-ether-to-gain-ground/": "2026-12-08T00:03:13.052210+00:00",
     "InvestingLive|https://investinglive.com/stocks/is-nvda-stock-a-buy/": "2026-12-08T00:03:13.052210+00:00",
     "InvestingLive|https://investinglive.com/education/explainer-what-scrapping-stamp-duty-on-90-of-uk-listed-shares-would-really-mean/": "2026-12-08T00:03:13.052210+00:00",
-    "InvestingLive|https://investinglive.com/cryptocurrency/blackrock-and-fidelity-back-bitcoin-s-quantum-upgrade-as-btc-tries-recovery-from-weekend-rout/": "2026-12-08T00:03:13.052210+00:00"
+    "InvestingLive|https://investinglive.com/cryptocurrency/blackrock-and-fidelity-back-bitcoin-s-quantum-upgrade-as-btc-tries-recovery-from-weekend-rout/": "2026-12-08T00:03:13.052210+00:00",
+    "FinancialJuice|9883885": "2026-12-08T00:20:47.758762+00:00",
+    "FinancialJuice|9883886": "2026-12-08T00:26:51.726811+00:00",
+    "FinancialJuice|9883887": "2026-12-08T00:28:52.990532+00:00",
+    "FinancialJuice|9883891": "2026-12-08T00:30:54.009565+00:00",
+    "FinancialJuice|9883890": "2026-12-08T00:30:54.009565+00:00",
+    "FinancialJuice|9883889": "2026-12-08T00:30:54.009565+00:00",
+    "FinancialJuice|9883888": "2026-12-08T00:30:54.009565+00:00",
+    "FinancialJuice|9883902": "2026-12-08T00:35:26.610099+00:00",
+    "FinancialJuice|9883904": "2026-12-08T00:43:01.205877+00:00",
+    "FinancialJuice|9883905": "2026-12-08T00:48:34.549774+00:00",
+    "FinancialJuice|9883917": "2026-12-08T01:01:31.617696+00:00"
   },
   "news_seeded": true
 }
