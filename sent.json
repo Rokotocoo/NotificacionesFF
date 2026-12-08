@@ -18,7 +18,8 @@
     "2026-12-07T04:15:00-05:00|GBP|BOE Gov Bailey Speaks": "2026-12-07T09:01:40.052109+00:00",
     "2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks": "2026-12-07T13:17:47.125067+00:00",
     "2026-12-07T22:30:00-05:00|AUD|Cash Rate": "2026-12-08T03:15:44.658047+00:00",
-    "2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement": "2026-12-08T03:15:44.658047+00:00"
+    "2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement": "2026-12-08T03:15:44.658047+00:00",
+    "2026-12-07T23:30:00-05:00|AUD|RBA Press Conference": "2026-12-08T04:17:55.281791+00:00"
   },
   "summaries": [
     "2026-11-28",
@@ -33,11 +34,6 @@
     "2026-12-07"
   ],
   "news": {
-    "FinancialJuice|9881218": "2026-12-05T03:36:11.758562+00:00",
-    "FinancialJuice|9881219": "2026-12-05T03:37:42.324111+00:00",
-    "FinancialJuice|9881236": "2026-12-05T04:18:46.577666+00:00",
-    "FinancialJuice|9881235": "2026-12-05T04:18:46.577666+00:00",
-    "FinancialJuice|9881234": "2026-12-05T04:18:46.577666+00:00",
     "InvestingLive|https://investinglive.com/central-banks/bank-of-korea-signals-more-hikes-as-15-of-21-rate-projections-sit-above-3-25/": "2026-12-05T04:49:36.945646+00:00",
     "FinancialJuice|9881285": "2026-12-05T06:41:01.051322+00:00",
     "InvestingLive|https://investinglive.com/central-banks/boj-policymaker-tamura-hints-at-faster-rate-hikes-keeps-december-in-focus/": "2026-12-05T06:55:34.722485+00:00",
@@ -631,7 +627,36 @@
     "InvestingLive|https://investinglive.com/stocks/jpmorgan-sets-kospi-7-200-target-for-2027-as-ai-cycle-offsets-chip-margin-risk/": "2026-12-08T03:05:08.684755+00:00",
     "FinancialJuice|9884136": "2026-12-08T03:30:23.998484+00:00",
     "FinancialJuice|9884135": "2026-12-08T03:30:23.998484+00:00",
-    "FinancialJuice|9884134": "2026-12-08T03:30:23.998484+00:00"
+    "FinancialJuice|9884134": "2026-12-08T03:30:23.998484+00:00",
+    "FinancialJuice|9884167": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884166": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884155": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884154": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884153": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884152": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884151": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884150": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884149": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884148": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884147": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884146": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884145": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884144": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884143": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884139": "2026-12-08T03:42:33.091447+00:00",
+    "FinancialJuice|9884173": "2026-12-08T03:56:43.390717+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/": "2026-12-08T04:05:18.186849+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/goldman-brings-first-rba-cut-forward-to-august-2027-as-business-conditions-slump/": "2026-12-08T04:05:18.186849+00:00",
+    "InvestingLive|https://investinglive.com/news/china-s-exports-rise-30-in-november-as-imports-surge-42-and-crude-buying-jumps/": "2026-12-08T04:05:18.186849+00:00",
+    "FinancialJuice|9884208": "2026-12-08T04:18:56.022327+00:00",
+    "FinancialJuice|9884210": "2026-12-08T04:19:26.358801+00:00",
+    "FinancialJuice|9884209": "2026-12-08T04:19:26.358801+00:00",
+    "FinancialJuice|9884211": "2026-12-08T04:20:57.012544+00:00",
+    "FinancialJuice|9884212": "2026-12-08T04:23:28.442400+00:00",
+    "FinancialJuice|9884213": "2026-12-08T04:27:00.213284+00:00",
+    "FinancialJuice|9884214": "2026-12-08T04:30:32.133466+00:00",
+    "FinancialJuice|9884222": "2026-12-08T04:31:02.439935+00:00",
+    "FinancialJuice|9884221": "2026-12-08T04:31:02.439935+00:00"
   },
   "news_seeded": true
 }
