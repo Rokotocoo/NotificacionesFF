@@ -23,7 +23,6 @@
     "2026-12-08T21:00:00-05:00|NZD|RBNZ Press Conference": "2026-12-09T01:49:48.854211+00:00"
   },
   "summaries": [
-    "2026-11-29",
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
@@ -32,10 +31,10 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "news": {
-    "FinancialJuice|9881863": "2026-12-06T06:57:26.869104+00:00",
     "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/": "2026-12-06T09:49:18.476939+00:00",
     "FinancialJuice|9881940": "2026-12-06T13:14:37.872996+00:00",
     "InvestingLive|https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-10/": "2026-12-06T13:15:08.200028+00:00",
@@ -968,7 +967,37 @@
     "FinancialJuice|9886221": "2026-12-09T06:22:57.982632+00:00",
     "FinancialJuice|9886220": "2026-12-09T06:22:57.982632+00:00",
     "FinancialJuice|9886219": "2026-12-09T06:22:57.982632+00:00",
-    "FinancialJuice|9886218": "2026-12-09T06:22:57.982632+00:00"
+    "FinancialJuice|9886218": "2026-12-09T06:22:57.982632+00:00",
+    "FinancialJuice|9886288": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886268": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886269": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886267": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886266": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886265": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886264": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886263": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886262": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886254": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886235": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886234": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886233": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886232": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886231": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886230": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886229": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886228": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886227": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886226": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886225": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886224": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886223": "2026-12-09T07:13:28.859894+00:00",
+    "FinancialJuice|9886222": "2026-12-09T07:13:28.859894+00:00",
+    "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-9-december-10am-new-york-cut/": "2026-12-09T07:13:28.859894+00:00",
+    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-103/": "2026-12-09T08:02:26.382871+00:00",
+    "InvestingLive|https://investinglive.com/education/velaris-markets-begins-mauritius-licensing-process-for-its-mt5-brokerage/": "2026-12-09T08:02:26.382871+00:00",
+    "InvestingLive|https://investinglive.com/forex/fomc-preview-is-the-bar-set-too-high-for-the-dollar/": "2026-12-09T08:02:26.382871+00:00",
+    "InvestingLive|https://investinglive.com/news/germany-s-trade-surplus-takes-a-hit-as-exports-stumble-in-october/": "2026-12-09T08:02:26.382871+00:00",
+    "FinancialJuice|9886334": "2026-12-09T08:02:56.650616+00:00"
   },
   "news_seeded": true
 }
