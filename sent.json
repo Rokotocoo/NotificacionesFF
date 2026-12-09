@@ -16,7 +16,10 @@
     "2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks": "2026-12-07T13:17:47.125067+00:00",
     "2026-12-07T22:30:00-05:00|AUD|Cash Rate": "2026-12-08T03:15:44.658047+00:00",
     "2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement": "2026-12-08T03:15:44.658047+00:00",
-    "2026-12-07T23:30:00-05:00|AUD|RBA Press Conference": "2026-12-08T04:17:55.281791+00:00"
+    "2026-12-07T23:30:00-05:00|AUD|RBA Press Conference": "2026-12-08T04:17:55.281791+00:00",
+    "2026-12-08T20:00:00-05:00|NZD|Official Cash Rate": "2026-12-09T00:49:22.277116+00:00",
+    "2026-12-08T20:00:00-05:00|NZD|RBNZ Monetary Policy Statement": "2026-12-09T00:49:22.277116+00:00",
+    "2026-12-08T20:00:00-05:00|NZD|RBNZ Rate Statement": "2026-12-09T00:49:22.277116+00:00"
   },
   "summaries": [
     "2026-11-29",
@@ -870,7 +873,34 @@
     "InvestingLive|https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/": "2026-12-09T00:00:44.387991+00:00",
     "InvestingLive|https://investinglive.com/central-banks/rbnz-governor-breman-to-miss-hike-day-media-conference-through-illness-silk-steps-in/": "2026-12-09T00:00:44.387991+00:00",
     "InvestingLive|https://investinglive.com/stocks/jpm-stays-underweight-on-nvidia-bonds-as-10-q-deadline-nears-sees-months-of-scrutiny/": "2026-12-09T00:01:44.755334+00:00",
-    "InvestingLive|https://investinglive.com/commodities/riyadh-tower-hit-in-reported-houthi-strike-as-2-more-tankers-burn-in-hormuz-oil-on-alert/": "2026-12-09T00:01:44.755334+00:00"
+    "InvestingLive|https://investinglive.com/commodities/riyadh-tower-hit-in-reported-houthi-strike-as-2-more-tankers-burn-in-hormuz-oil-on-alert/": "2026-12-09T00:01:44.755334+00:00",
+    "FinancialJuice|9885730": "2026-12-09T00:23:43.264790+00:00",
+    "FinancialJuice|9885750": "2026-12-09T00:43:50.343885+00:00",
+    "FinancialJuice|9885762": "2026-12-09T00:53:54.514368+00:00",
+    "FinancialJuice|9885763": "2026-12-09T01:01:16.958684+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/": "2026-12-09T01:01:16.958684+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6698-reuters-estimate/": "2026-12-09T01:01:16.958684+00:00",
+    "InvestingLive|https://investinglive.com/commodities/api-shows-3-bigger-than-expected-us-oil-builds-but-gulf-attacks-keep-crude-supported/": "2026-12-09T01:01:59.792406+00:00",
+    "InvestingLive|https://investinglive.com/cryptocurrency/gamestop-dumps-bitcoin-about-20-below-cost-but-the-viral-300m-loss-claim-is-wrong/": "2026-12-09T01:01:59.792406+00:00",
+    "InvestingLive|https://investinglive.com/stock-market-update/hsbc-firms-spend-just-16-a-worker-a-month-on-ai-so-the-real-payoff-has-barely-begun/": "2026-12-09T01:01:59.792406+00:00",
+    "InvestingLive|https://investinglive.com/forex/south-korea-q3-gdp-revised-up-to-1-1-as-s-p-says-won-still-undervalued-near-2-year-high/": "2026-12-09T01:01:59.792406+00:00",
+    "FinancialJuice|9885784": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885783": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885780": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885779": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885778": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885777": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885776": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885775": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885774": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885773": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885772": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885771": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885770": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885769": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885768": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885767": "2026-12-09T01:03:00.034703+00:00",
+    "FinancialJuice|9885766": "2026-12-09T01:03:00.034703+00:00"
   },
   "news_seeded": true
 }
