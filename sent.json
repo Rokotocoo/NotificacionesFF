@@ -1,7 +1,5 @@
 {
   "alerts": {
-    "2026-12-01T05:00:00-05:00|EUR|Core CPI Flash Estimate y/y": "2026-12-01T09:46:15.683348+00:00",
-    "2026-12-01T05:00:00-05:00|EUR|CPI Flash Estimate y/y": "2026-12-01T09:46:15.683348+00:00",
     "2026-12-01T19:30:00-05:00|AUD|GDP q/q": "2026-12-02T00:26:01.179985+00:00",
     "2026-12-02T02:30:00-05:00|CHF|CPI m/m": "2026-12-02T07:19:26.326231+00:00",
     "2026-12-03T04:00:00-05:00|EUR|ECB President Lagarde Speaks": "2026-12-03T08:46:24.230846+00:00",
@@ -35,7 +33,6 @@
     "2026-12-09"
   ],
   "news": {
-    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-outlook-btc-crashes-towards-40k-can-crypto-survive-the-ai-cryptography-threat/": "2026-12-06T09:49:18.476939+00:00",
     "FinancialJuice|9881940": "2026-12-06T13:14:37.872996+00:00",
     "InvestingLive|https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-10/": "2026-12-06T13:15:08.200028+00:00",
     "FinancialJuice|9881962": "2026-12-06T14:01:27.245165+00:00",
@@ -997,7 +994,19 @@
     "InvestingLive|https://investinglive.com/education/velaris-markets-begins-mauritius-licensing-process-for-its-mt5-brokerage/": "2026-12-09T08:02:26.382871+00:00",
     "InvestingLive|https://investinglive.com/forex/fomc-preview-is-the-bar-set-too-high-for-the-dollar/": "2026-12-09T08:02:26.382871+00:00",
     "InvestingLive|https://investinglive.com/news/germany-s-trade-surplus-takes-a-hit-as-exports-stumble-in-october/": "2026-12-09T08:02:26.382871+00:00",
-    "FinancialJuice|9886334": "2026-12-09T08:02:56.650616+00:00"
+    "FinancialJuice|9886334": "2026-12-09T08:02:56.650616+00:00",
+    "FinancialJuice|9886421": "2026-12-09T09:16:17.628843+00:00",
+    "FinancialJuice|9886420": "2026-12-09T09:16:17.628843+00:00",
+    "FinancialJuice|9886419": "2026-12-09T09:16:17.628843+00:00",
+    "FinancialJuice|9886401": "2026-12-09T09:16:17.628843+00:00",
+    "InvestingLive|https://investinglive.com/stocks/european-stock-market-open-regional-stocks-push-higher-but-us-futures-flash-caution/": "2026-12-09T09:16:17.628843+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/": "2026-12-09T09:16:17.628843+00:00",
+    "FinancialJuice|9886457": "2026-12-09T09:34:26.764918+00:00",
+    "FinancialJuice|9886458": "2026-12-09T09:42:00.794736+00:00",
+    "FinancialJuice|9886459": "2026-12-09T09:45:32.465055+00:00",
+    "InvestingLive|https://investinglive.com/education/order-book-heatmap-why-historical/": "2026-12-09T10:03:11.046432+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-is-consolidating-ahead-of-the-fomc-decision-what-are-the-possible-outcomes/": "2026-12-09T10:03:11.046432+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-chart-of-the-day-can-the-fed-unlock-a-run-towards-4-000/": "2026-12-09T10:03:11.046432+00:00"
   },
   "news_seeded": true
 }
