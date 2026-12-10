@@ -38,20 +38,6 @@
     "2026-12-09"
   ],
   "news": {
-    "InvestingLive|https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/": "2026-12-07T02:02:08.621730+00:00",
-    "InvestingLive|https://investinglive.com/cryptocurrency/wallet-tied-to-coinbase-user-thefts-buys-23-5m-of-ether-after-slide-to-2026-lows/": "2026-12-07T02:02:08.621730+00:00",
-    "InvestingLive|https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/": "2026-12-07T02:02:08.621730+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7073-vs-estimate-at-6-6663/": "2026-12-07T02:02:08.621730+00:00",
-    "InvestingLive|https://investinglive.com/stocks/morgan-stanley-s-wilson-says-the-low-is-in-his-3-step-buy-signal-and-a-skeptic-s-view/": "2026-12-07T02:02:08.621730+00:00",
-    "FinancialJuice|9882274": "2026-12-07T02:03:39.488541+00:00",
-    "FinancialJuice|9882277": "2026-12-07T02:28:34.523936+00:00",
-    "FinancialJuice|9882276": "2026-12-07T02:28:34.523936+00:00",
-    "FinancialJuice|9882275": "2026-12-07T02:28:34.523936+00:00",
-    "FinancialJuice|9882285": "2026-12-07T02:33:06.156744+00:00",
-    "FinancialJuice|9882286": "2026-12-07T02:34:36.959083+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/": "2026-12-07T03:02:16.568709+00:00",
-    "InvestingLive|https://investinglive.com/stock-market-update/stocks-india-s-10-minute-closing-auction-starts-today-what-traders-should-watch/": "2026-12-07T03:02:16.568709+00:00",
-    "FinancialJuice|9882319": "2026-12-07T03:14:53.404128+00:00",
     "FinancialJuice|9882344": "2026-12-07T03:48:53.245377+00:00",
     "InvestingLive|https://investinglive.com/commodities/iran-hits-the-gulf-s-oil-workaround-as-tankers-are-struck-at-fujairah-transfer-hub/": "2026-12-07T04:02:03.292511+00:00",
     "InvestingLive|https://investinglive.com/central-banks/rba-to-hold-at-4-85-rbnz-to-hike-to-3-uob-previews-a-trans-tasman-policy-split/": "2026-12-07T04:02:03.292511+00:00",
@@ -1276,7 +1262,15 @@
     "InvestingLive|https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/": "2026-12-10T01:00:29.881755+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6665-reuters-estimate/": "2026-12-10T01:00:29.881755+00:00",
     "InvestingLive|https://investinglive.com/central-banks/china-s-cicc-says-the-fed-may-be-at-peak-hawkishness-3-reasons-it-sees-relief-in-2027/": "2026-12-10T01:00:29.881755+00:00",
-    "InvestingLive|https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/": "2026-12-10T01:00:29.881755+00:00"
+    "InvestingLive|https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/": "2026-12-10T01:00:29.881755+00:00",
+    "InvestingLive|https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/": "2026-12-10T02:42:38.553247+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/snb-preview-a-hold-at-0-expected-but-4-things-could-make-it-a-hawkish-one/": "2026-12-10T02:42:38.553247+00:00",
+    "InvestingLive|https://investinglive.com/cryptocurrency/anthropic-prices-an-ai-built-elliptic-curve-attack-in-the-billions-no-quantum-needed/": "2026-12-10T02:42:38.553247+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7053-vs-estimate-at-6-6665/": "2026-12-10T02:42:38.553247+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/": "2026-12-10T02:42:38.553247+00:00",
+    "InvestingLive|https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/": "2026-12-10T03:00:48.605922+00:00",
+    "InvestingLive|https://investinglive.com/stock-market-update/south-korea-readies-its-stock-market-backstop-as-the-kospi-s-post-fed-rally-fades/": "2026-12-10T03:00:48.605922+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/apollo-s-slok-the-fed-is-fighting-the-wrong-battle-with-6-signs-ai-capex-is-cooling/": "2026-12-10T03:00:48.605922+00:00"
   },
   "news_seeded": true
 }
