@@ -1,6 +1,5 @@
 {
   "alerts": {
-    "2026-12-01T19:30:00-05:00|AUD|GDP q/q": "2026-12-02T00:26:01.179985+00:00",
     "2026-12-02T02:30:00-05:00|CHF|CPI m/m": "2026-12-02T07:19:26.326231+00:00",
     "2026-12-03T04:00:00-05:00|EUR|ECB President Lagarde Speaks": "2026-12-03T08:46:24.230846+00:00",
     "2026-12-04T08:30:00-05:00|CAD|Employment Change": "2026-12-04T13:16:49.536181+00:00",
@@ -39,13 +38,6 @@
     "2026-12-09"
   ],
   "news": {
-    "FinancialJuice|9882159": "2026-12-07T00:14:35.479730+00:00",
-    "FinancialJuice|9882158": "2026-12-07T00:14:35.479730+00:00",
-    "InvestingLive|https://investinglive.com/education/real-yields-explained-5-things-to-know-about-tips-and-the-rate-bofa-says-pops-bubbles/": "2026-12-07T00:14:35.479730+00:00",
-    "InvestingLive|https://investinglive.com/stocks/bonds-pop-bubbles-bofa-flags-us-real-yields-near-3-as-a-warning-for-the-ai-trade/": "2026-12-07T00:14:35.479730+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/rbnz-set-to-hike-to-3-on-wednesday-25-of-27-economists-say-with-more-to-come-by-march/": "2026-12-07T00:14:35.479730+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/nzier-shadow-board-backs-a-25bp-ocr-hike-as-weak-kiwi-and-sticky-inflation-bite/": "2026-12-07T00:14:35.479730+00:00",
-    "FinancialJuice|9882168": "2026-12-07T00:24:42.940029+00:00",
     "InvestingLive|https://investinglive.com/news/uk-christmas-spending-seen-flat-at-22-7bn-as-hiring-weakens-for-a-second-month/": "2026-12-07T01:02:29.055608+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6663-reuters-estimate/": "2026-12-07T01:02:29.055608+00:00",
     "InvestingLive|https://investinglive.com/stocks/taiwan-ai-server-makers-pause-shipments-to-5-markets-but-deny-nvidia-ordered-it/": "2026-12-07T01:02:29.055608+00:00",
@@ -1270,7 +1262,25 @@
     "InvestingLive|https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027/": "2026-12-09T23:00:50.811623+00:00",
     "InvestingLive|https://investinglive.com/stocks/nvidia-s-stop-start-10-q-carries-three-warnings-yet-shares-finish-after-hours-higher/": "2026-12-09T23:00:50.811623+00:00",
     "FinancialJuice|9887609": "2026-12-09T23:01:21.035159+00:00",
-    "FinancialJuice|9887630": "2026-12-09T23:31:02.826161+00:00"
+    "FinancialJuice|9887630": "2026-12-09T23:31:02.826161+00:00",
+    "FinancialJuice|9887670": "2026-12-09T23:49:43.786281+00:00",
+    "FinancialJuice|9887674": "2026-12-09T23:50:14.117677+00:00",
+    "FinancialJuice|9887673": "2026-12-09T23:50:14.117677+00:00",
+    "FinancialJuice|9887671": "2026-12-09T23:50:14.117677+00:00",
+    "FinancialJuice|9887680": "2026-12-09T23:51:45.122889+00:00",
+    "FinancialJuice|9887679": "2026-12-09T23:51:45.122889+00:00",
+    "FinancialJuice|9887678": "2026-12-09T23:51:45.122889+00:00",
+    "FinancialJuice|9887677": "2026-12-09T23:51:45.122889+00:00",
+    "FinancialJuice|9887676": "2026-12-09T23:51:45.122889+00:00",
+    "FinancialJuice|9887675": "2026-12-09T23:56:18.957760+00:00",
+    "FinancialJuice|9887672": "2026-12-09T23:56:18.957760+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/japan-wholesale-prices-jump-7-7-matching-the-year-s-high-as-power-and-fuel-costs-surge/": "2026-12-10T00:00:52.502994+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/why-hong-kong-just-hiked-to-4-50-5-things-traders-need-to-know-about-the-hkd-peg/": "2026-12-10T00:00:52.502994+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/": "2026-12-10T00:00:52.502994+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/": "2026-12-10T00:00:52.502994+00:00",
+    "FinancialJuice|9887687": "2026-12-10T00:01:53.611854+00:00",
+    "FinancialJuice|9887686": "2026-12-10T00:01:53.611854+00:00",
+    "FinancialJuice|9887707": "2026-12-10T00:27:42.279809+00:00"
   },
   "news_seeded": true
 }
