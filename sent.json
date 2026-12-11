@@ -44,17 +44,6 @@
     "2026-12-10"
   ],
   "news": {
-    "FinancialJuice|9883885": "2026-12-08T00:20:47.758762+00:00",
-    "FinancialJuice|9883886": "2026-12-08T00:26:51.726811+00:00",
-    "FinancialJuice|9883887": "2026-12-08T00:28:52.990532+00:00",
-    "FinancialJuice|9883891": "2026-12-08T00:30:54.009565+00:00",
-    "FinancialJuice|9883890": "2026-12-08T00:30:54.009565+00:00",
-    "FinancialJuice|9883889": "2026-12-08T00:30:54.009565+00:00",
-    "FinancialJuice|9883888": "2026-12-08T00:30:54.009565+00:00",
-    "FinancialJuice|9883902": "2026-12-08T00:35:26.610099+00:00",
-    "FinancialJuice|9883904": "2026-12-08T00:43:01.205877+00:00",
-    "FinancialJuice|9883905": "2026-12-08T00:48:34.549774+00:00",
-    "FinancialJuice|9883917": "2026-12-08T01:01:31.617696+00:00",
     "FinancialJuice|9883942": "2026-12-08T01:31:36.289826+00:00",
     "FinancialJuice|9883941": "2026-12-08T01:31:36.289826+00:00",
     "FinancialJuice|9883930": "2026-12-08T01:31:36.289826+00:00",
@@ -1212,7 +1201,11 @@
     "InvestingLive|https://investinglive.com/technical-analysis/s-p-500-futures-today-three-trade-ideas-for-prop-traders/": "2026-12-11T00:03:49.706422+00:00",
     "InvestingLive|https://investinglive.com/stocks/costco-s-q1-earnings-beat-leans-on-0-73-of-one-offs-as-sales-rise-12-7/": "2026-12-11T00:03:49.706422+00:00",
     "InvestingLive|https://investinglive.com/stocks/ercot-disqualifies-18-texas-data-center-projects-worth-11-gw-in-abbott-ordered-audit/": "2026-12-11T00:03:49.706422+00:00",
-    "InvestingLive|https://investinglive.com/stocks/private-credit-morgan-stanley-fund-s-redemptions-fall-20-and-2-in-3-requests-are-leftovers/": "2026-12-11T00:03:49.706422+00:00"
+    "InvestingLive|https://investinglive.com/stocks/private-credit-morgan-stanley-fund-s-redemptions-fall-20-and-2-in-3-requests-are-leftovers/": "2026-12-11T00:03:49.706422+00:00",
+    "InvestingLive|https://investinglive.com/stocks/gamestop-s-big-week-record-profit-bitcoin-exit-and-a-plan-to-double-its-share-count/": "2026-12-11T01:03:32.864230+00:00",
+    "InvestingLive|https://investinglive.com/stocks/ubs-says-the-ai-spending-scare-is-about-timing-not-demand-and-sticks-with-stocks/": "2026-12-11T01:03:32.864230+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6902-reuters-estimate/": "2026-12-11T01:03:32.864230+00:00",
+    "InvestingLive|https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/": "2026-12-11T01:03:32.864230+00:00"
   },
   "news_seeded": true
 }
