@@ -37,24 +37,6 @@
     "2026-12-12"
   ],
   "news": {
-    "FinancialJuice|9887670": "2026-12-09T23:49:43.786281+00:00",
-    "FinancialJuice|9887674": "2026-12-09T23:50:14.117677+00:00",
-    "FinancialJuice|9887673": "2026-12-09T23:50:14.117677+00:00",
-    "FinancialJuice|9887671": "2026-12-09T23:50:14.117677+00:00",
-    "FinancialJuice|9887680": "2026-12-09T23:51:45.122889+00:00",
-    "FinancialJuice|9887679": "2026-12-09T23:51:45.122889+00:00",
-    "FinancialJuice|9887678": "2026-12-09T23:51:45.122889+00:00",
-    "FinancialJuice|9887677": "2026-12-09T23:51:45.122889+00:00",
-    "FinancialJuice|9887676": "2026-12-09T23:51:45.122889+00:00",
-    "FinancialJuice|9887675": "2026-12-09T23:56:18.957760+00:00",
-    "FinancialJuice|9887672": "2026-12-09T23:56:18.957760+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/japan-wholesale-prices-jump-7-7-matching-the-year-s-high-as-power-and-fuel-costs-surge/": "2026-12-10T00:00:52.502994+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/why-hong-kong-just-hiked-to-4-50-5-things-traders-need-to-know-about-the-hkd-peg/": "2026-12-10T00:00:52.502994+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/": "2026-12-10T00:00:52.502994+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/": "2026-12-10T00:00:52.502994+00:00",
-    "FinancialJuice|9887687": "2026-12-10T00:01:53.611854+00:00",
-    "FinancialJuice|9887686": "2026-12-10T00:01:53.611854+00:00",
-    "FinancialJuice|9887707": "2026-12-10T00:27:42.279809+00:00",
     "FinancialJuice|9887741": "2026-12-10T00:59:59.564617+00:00",
     "InvestingLive|https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/": "2026-12-10T01:00:29.881755+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6665-reuters-estimate/": "2026-12-10T01:00:29.881755+00:00",
@@ -722,7 +704,11 @@
     "FinancialJuice|9891819": "2026-12-12T22:09:46.224626+00:00",
     "FinancialJuice|9891820": "2026-12-12T22:10:16.444561+00:00",
     "FinancialJuice|9891821": "2026-12-12T22:11:46.921302+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027/": "2026-12-12T23:01:39.315409+00:00"
+    "InvestingLive|https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027/": "2026-12-12T23:01:39.315409+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/japan-wholesale-prices-jump-7-7-matching-the-year-s-high-as-power-and-fuel-costs-surge/": "2026-12-13T00:01:23.608385+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/why-hong-kong-just-hiked-to-4-50-5-things-traders-need-to-know-about-the-hkd-peg/": "2026-12-13T00:01:23.608385+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/": "2026-12-13T00:01:23.608385+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/": "2026-12-13T00:01:23.608385+00:00"
   },
   "news_seeded": true
 }
