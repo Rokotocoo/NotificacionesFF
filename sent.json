@@ -37,11 +37,6 @@
     "2026-12-12"
   ],
   "news": {
-    "FinancialJuice|9887741": "2026-12-10T00:59:59.564617+00:00",
-    "InvestingLive|https://investinglive.com/stocks/nvidia-s-10-q-signals-the-huang-investigations-are-only-beginning-with-a-new-subpoena/": "2026-12-10T01:00:29.881755+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6665-reuters-estimate/": "2026-12-10T01:00:29.881755+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/china-s-cicc-says-the-fed-may-be-at-peak-hawkishness-3-reasons-it-sees-relief-in-2027/": "2026-12-10T01:00:29.881755+00:00",
-    "InvestingLive|https://investinglive.com/news/us-cpi-preview-the-3-numbers-that-could-decide-a-january-fed-hike-after-wednesday-s-move/": "2026-12-10T01:00:29.881755+00:00",
     "InvestingLive|https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/": "2026-12-10T02:42:38.553247+00:00",
     "InvestingLive|https://investinglive.com/central-banks/snb-preview-a-hold-at-0-expected-but-4-things-could-make-it-a-hawkish-one/": "2026-12-10T02:42:38.553247+00:00",
     "InvestingLive|https://investinglive.com/cryptocurrency/anthropic-prices-an-ai-built-elliptic-curve-attack-in-the-billions-no-quantum-needed/": "2026-12-10T02:42:38.553247+00:00",
@@ -708,7 +703,9 @@
     "InvestingLive|https://investinglive.com/central-banks/japan-wholesale-prices-jump-7-7-matching-the-year-s-high-as-power-and-fuel-costs-surge/": "2026-12-13T00:01:23.608385+00:00",
     "InvestingLive|https://investinglive.com/central-banks/why-hong-kong-just-hiked-to-4-50-5-things-traders-need-to-know-about-the-hkd-peg/": "2026-12-13T00:01:23.608385+00:00",
     "InvestingLive|https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/": "2026-12-13T00:01:23.608385+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/": "2026-12-13T00:01:23.608385+00:00"
+    "InvestingLive|https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/": "2026-12-13T00:01:23.608385+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6665-reuters-estimate/": "2026-12-13T01:01:21.545592+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/china-s-cicc-says-the-fed-may-be-at-peak-hawkishness-3-reasons-it-sees-relief-in-2027/": "2026-12-13T01:01:21.545592+00:00"
   },
   "news_seeded": true
 }
