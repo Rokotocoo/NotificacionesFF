@@ -37,14 +37,6 @@
     "2026-12-12"
   ],
   "news": {
-    "InvestingLive|https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/": "2026-12-10T02:42:38.553247+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/snb-preview-a-hold-at-0-expected-but-4-things-could-make-it-a-hawkish-one/": "2026-12-10T02:42:38.553247+00:00",
-    "InvestingLive|https://investinglive.com/cryptocurrency/anthropic-prices-an-ai-built-elliptic-curve-attack-in-the-billions-no-quantum-needed/": "2026-12-10T02:42:38.553247+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7053-vs-estimate-at-6-6665/": "2026-12-10T02:42:38.553247+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/": "2026-12-10T02:42:38.553247+00:00",
-    "InvestingLive|https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/": "2026-12-10T03:00:48.605922+00:00",
-    "InvestingLive|https://investinglive.com/stock-market-update/south-korea-readies-its-stock-market-backstop-as-the-kospi-s-post-fed-rally-fades/": "2026-12-10T03:00:48.605922+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/apollo-s-slok-the-fed-is-fighting-the-wrong-battle-with-6-signs-ai-capex-is-cooling/": "2026-12-10T03:00:48.605922+00:00",
     "InvestingLive|https://investinglive.com/central-banks/two-more-then-done-uob-lifts-its-fed-call-to-hikes-in-january-and-march-2027/": "2026-12-10T04:25:44.137770+00:00",
     "InvestingLive|https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/": "2026-12-10T05:01:04.447406+00:00",
     "InvestingLive|https://investinglive.com/education/market-playbook-how-overtrading-can-ruin-your-prop-trading-challenge/": "2026-12-10T06:12:13.624293+00:00",
@@ -705,7 +697,11 @@
     "InvestingLive|https://investinglive.com/central-banks/is-wall-street-doing-the-fed-s-job-for-it-four-views-on-tighter-financial-conditions/": "2026-12-13T00:01:23.608385+00:00",
     "InvestingLive|https://investinglive.com/central-banks/goldman-sachs-sees-a-shallow-fed-hiking-cycle-and-10-year-treasuries-easing-to-4-6-by-end-2027/": "2026-12-13T00:01:23.608385+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6665-reuters-estimate/": "2026-12-13T01:01:21.545592+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/china-s-cicc-says-the-fed-may-be-at-peak-hawkishness-3-reasons-it-sees-relief-in-2027/": "2026-12-13T01:01:21.545592+00:00"
+    "InvestingLive|https://investinglive.com/central-banks/china-s-cicc-says-the-fed-may-be-at-peak-hawkishness-3-reasons-it-sees-relief-in-2027/": "2026-12-13T01:01:21.545592+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/snb-preview-a-hold-at-0-expected-but-4-things-could-make-it-a-hawkish-one/": "2026-12-13T02:43:31.964545+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7053-vs-estimate-at-6-6665/": "2026-12-13T02:43:31.964545+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/was-that-the-fed-s-last-dot-plot-3-ways-a-warsh-rethink-could-change-trading-in-2027/": "2026-12-13T02:43:31.964545+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/apollo-s-slok-the-fed-is-fighting-the-wrong-battle-with-6-signs-ai-capex-is-cooling/": "2026-12-13T03:01:38.104985+00:00"
   },
   "news_seeded": true
 }
