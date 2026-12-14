@@ -37,15 +37,6 @@
     "2026-12-13"
   ],
   "news": {
-    "InvestingLive|https://investinglive.com/stocks/gamestop-s-big-week-record-profit-bitcoin-exit-and-a-plan-to-double-its-share-count/": "2026-12-11T01:03:32.864230+00:00",
-    "InvestingLive|https://investinglive.com/stocks/ubs-says-the-ai-spending-scare-is-about-timing-not-demand-and-sticks-with-stocks/": "2026-12-11T01:03:32.864230+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6902-reuters-estimate/": "2026-12-11T01:03:32.864230+00:00",
-    "InvestingLive|https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/": "2026-12-11T01:03:32.864230+00:00",
-    "InvestingLive|https://investinglive.com/forex/explainer-how-japan-could-use-a-fed-facility-to-fund-its-next-yen-intervention/": "2026-12-11T02:19:29.718926+00:00",
-    "InvestingLive|https://investinglive.com/stocks/nvidia-to-keep-ownership-of-some-exported-ai-chips-as-lawmakers-criticism-continues/": "2026-12-11T02:19:29.718926+00:00",
-    "InvestingLive|https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60/": "2026-12-11T02:19:29.718926+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7088-vs-estimate-at-6-6902/": "2026-12-11T02:19:29.718926+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/rba-staff-warn-ai-sell-off-could-spill-into-australia-as-stocks-and-the-aussie-slide/": "2026-12-11T02:19:29.718926+00:00",
     "InvestingLive|https://investinglive.com/forex/can-ai-predict-the-next-yen-intervention-3-reasons-the-robot-can-t-name-the-day/": "2026-12-11T03:03:34.232502+00:00",
     "InvestingLive|https://investinglive.com/forex/state-street-says-japan-has-staked-its-credibility-on-the-yen-s-mid-160s-line/": "2026-12-11T03:03:34.232502+00:00",
     "InvestingLive|https://investinglive.com/central-banks/goldman-sees-boj-hiking-to-1-5-next-week-with-2-more-moves-possible-by-june-2027/": "2026-12-11T04:02:56.123361+00:00",
@@ -457,7 +448,20 @@
     "InvestingLive|https://investinglive.com/forex/nzd-outlook-cut-across-four-years-as-nzier-forecasters-lift-growth-and-inflation-views/": "2026-12-14T00:04:13.375894+00:00",
     "FinancialJuice|9892300": "2026-12-14T00:04:43.664964+00:00",
     "FinancialJuice|9892305": "2026-12-14T00:27:57.303570+00:00",
-    "FinancialJuice|9892308": "2026-12-14T00:34:30.904646+00:00"
+    "FinancialJuice|9892308": "2026-12-14T00:34:30.904646+00:00",
+    "FinancialJuice|9892313": "2026-12-14T01:38:49.095108+00:00",
+    "InvestingLive|https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/": "2026-12-14T01:38:49.095108+00:00",
+    "InvestingLive|https://investinglive.com/stocks/jpmorgan-makes-meta-a-top-2027-pick-on-23-revenue-growth-sees-ai-peak-burn-next-year/": "2026-12-14T01:38:49.095108+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6842-reuters-estimate/": "2026-12-14T01:38:49.095108+00:00",
+    "InvestingLive|https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/": "2026-12-14T01:38:49.095108+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/": "2026-12-14T01:38:49.095108+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6902-reuters-estimate/": "2026-12-14T01:39:19.525778+00:00",
+    "InvestingLive|https://investinglive.com/education/rollover-week-on-a-prop-challenge-why-yesterday-s-levels-can-cost-you-today/": "2026-12-14T02:01:01.619780+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7057-vs-estimate-at-6-6842/": "2026-12-14T02:01:01.619780+00:00",
+    "InvestingLive|https://investinglive.com/stocks/bp-sells-uk-north-sea-business-to-serica-for-up-to-3-6-billion-ending-a-six-decade-run/": "2026-12-14T02:01:01.619780+00:00",
+    "InvestingLive|https://investinglive.com/stocks/openai-missed-its-enterprise-sales-target-by-42-in-november-adding-to-ai-spending-doubts/": "2026-12-14T02:01:01.619780+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7088-vs-estimate-at-6-6902/": "2026-12-14T02:20:12.415930+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/rba-staff-warn-ai-sell-off-could-spill-into-australia-as-stocks-and-the-aussie-slide/": "2026-12-14T02:20:12.415930+00:00"
   },
   "news_seeded": true
 }
