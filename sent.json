@@ -31,7 +31,6 @@
     "2026-12-15T02:00:00-05:00|GBP|Average Earnings Index 3m/y": "2026-12-15T06:47:08.655314+00:00"
   },
   "summaries": [
-    "2026-12-05",
     "2026-12-06",
     "2026-12-07",
     "2026-12-08",
@@ -40,11 +39,10 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "news": {
-    "FinancialJuice|9891498": "2026-12-12T08:33:29.144398+00:00",
-    "FinancialJuice|9891497": "2026-12-12T08:33:29.144398+00:00",
     "FinancialJuice|9891516": "2026-12-12T09:05:39.978679+00:00",
     "FinancialJuice|9891529": "2026-12-12T09:55:49.089930+00:00",
     "FinancialJuice|9891528": "2026-12-12T09:55:49.089930+00:00",
@@ -647,7 +645,38 @@
     "FinancialJuice|9894447": "2026-12-15T06:40:35.355845+00:00",
     "FinancialJuice|9894445": "2026-12-15T06:40:35.355845+00:00",
     "FinancialJuice|9894444": "2026-12-15T06:40:35.355845+00:00",
-    "FinancialJuice|9894460": "2026-12-15T06:48:39.654492+00:00"
+    "FinancialJuice|9894460": "2026-12-15T06:48:39.654492+00:00",
+    "FinancialJuice|9894529": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894513": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894512": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894497": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894496": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894471": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894470": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894469": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894464": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894467": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894465": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894463": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894462": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894461": "2026-12-15T07:57:10.420740+00:00",
+    "InvestingLive|https://investinglive.com/news/uk-october-ilo-unemployment-rate-4-7-vs-4-6-expected/": "2026-12-15T07:57:10.420740+00:00",
+    "InvestingLive|https://investinglive.com/stocks/stock-earnings-pick-of-the-week-micron-faces-a-big-test-as-tech-stocks-wobble/": "2026-12-15T07:57:10.420740+00:00",
+    "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-15-december-10am-new-york-cut/": "2026-12-15T07:57:10.420740+00:00",
+    "FinancialJuice|9894549": "2026-12-15T08:01:11.869297+00:00",
+    "FinancialJuice|9894548": "2026-12-15T08:01:11.869297+00:00",
+    "FinancialJuice|9894547": "2026-12-15T08:01:11.869297+00:00",
+    "FinancialJuice|9894546": "2026-12-15T08:01:11.869297+00:00",
+    "FinancialJuice|9894545": "2026-12-15T08:01:11.869297+00:00",
+    "FinancialJuice|9894544": "2026-12-15T08:01:11.869297+00:00",
+    "InvestingLive|https://investinglive.com/news/spain-november-final-cpi-4-0-vs-4-1-y-y-prelim/": "2026-12-15T08:03:13.403563+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-chart-of-the-day-a-slight-bounce-today-but-not-much-to-shout-about/": "2026-12-15T08:03:13.403563+00:00",
+    "InvestingLive|https://investinglive.com/education/free-trading-webinar-tomorrow-on-barriers-final-call-for-registration/": "2026-12-15T08:03:13.403563+00:00",
+    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-107/": "2026-12-15T08:03:13.403563+00:00",
+    "InvestingLive|https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/": "2026-12-15T08:03:13.403563+00:00",
+    "FinancialJuice|9894568": "2026-12-15T08:04:44.090543+00:00",
+    "FinancialJuice|9894598": "2026-12-15T08:44:57.333189+00:00",
+    "FinancialJuice|9894605": "2026-12-15T08:46:57.925443+00:00"
   },
   "news_seeded": true
 }
