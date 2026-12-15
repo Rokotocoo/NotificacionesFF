@@ -1,6 +1,5 @@
 {
   "alerts": {
-    "2026-12-07T04:15:00-05:00|GBP|BOE Gov Bailey Speaks": "2026-12-07T09:01:40.052109+00:00",
     "2026-12-07T08:30:00-05:00|EUR|ECB President-Designate Hernandez de Cos Speaks": "2026-12-07T13:17:47.125067+00:00",
     "2026-12-07T22:30:00-05:00|AUD|Cash Rate": "2026-12-08T03:15:44.658047+00:00",
     "2026-12-07T22:30:00-05:00|AUD|RBA Rate Statement": "2026-12-08T03:15:44.658047+00:00",
@@ -43,10 +42,6 @@
     "2026-12-15"
   ],
   "news": {
-    "FinancialJuice|9891516": "2026-12-12T09:05:39.978679+00:00",
-    "FinancialJuice|9891529": "2026-12-12T09:55:49.089930+00:00",
-    "FinancialJuice|9891528": "2026-12-12T09:55:49.089930+00:00",
-    "FinancialJuice|9891524": "2026-12-12T09:55:49.089930+00:00",
     "FinancialJuice|9891562": "2026-12-12T11:35:21.679602+00:00",
     "FinancialJuice|9891567": "2026-12-12T11:59:48.261681+00:00",
     "FinancialJuice|9891591": "2026-12-12T12:22:00.732168+00:00",
@@ -676,7 +671,39 @@
     "InvestingLive|https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/": "2026-12-15T08:03:13.403563+00:00",
     "FinancialJuice|9894568": "2026-12-15T08:04:44.090543+00:00",
     "FinancialJuice|9894598": "2026-12-15T08:44:57.333189+00:00",
-    "FinancialJuice|9894605": "2026-12-15T08:46:57.925443+00:00"
+    "FinancialJuice|9894605": "2026-12-15T08:46:57.925443+00:00",
+    "FinancialJuice|9894667": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894666": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894662": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894661": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894660": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894659": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894658": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894645": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894644": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894620": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894619": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894618": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894617": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894616": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894615": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894614": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894613": "2026-12-15T09:48:44.574752+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-remains-trapped-in-a-range-amid-hawkish-fed-and-iran-tensions-as-focus-shifts-to-us-pmis/": "2026-12-15T09:48:44.574752+00:00",
+    "InvestingLive|https://investinglive.com/stocks/european-stock-market-open-a-tentative-start-as-wall-street-looks-to-bounce-back/": "2026-12-15T09:48:44.574752+00:00",
+    "InvestingLive|https://investinglive.com/news/spain-inflation-cools-in-november-but-the-ecb-can-t-take-much-comfort-just-yet/": "2026-12-15T09:48:44.574752+00:00",
+    "FinancialJuice|9894702": "2026-12-15T09:52:46.961203+00:00",
+    "FinancialJuice|9894701": "2026-12-15T09:52:46.961203+00:00",
+    "FinancialJuice|9894707": "2026-12-15T10:00:52.227811+00:00",
+    "FinancialJuice|9894706": "2026-12-15T10:00:52.227811+00:00",
+    "FinancialJuice|9894705": "2026-12-15T10:00:52.227811+00:00",
+    "FinancialJuice|9894704": "2026-12-15T10:00:52.227811+00:00",
+    "FinancialJuice|9894703": "2026-12-15T10:00:52.227811+00:00",
+    "InvestingLive|https://investinglive.com/technical-analysis/fx-chart-of-the-day-aud-usd-staring-down-the-abyss/": "2026-12-15T10:03:23.558814+00:00",
+    "InvestingLive|https://investinglive.com/cryptocurrency/ethereum-extends-losses-as-macro-headwinds-overshadow-quantum-security-progress-what-s-next/": "2026-12-15T10:03:23.558814+00:00",
+    "FinancialJuice|9894736": "2026-12-15T10:24:34.944698+00:00",
+    "FinancialJuice|9894737": "2026-12-15T10:29:07.297890+00:00",
+    "FinancialJuice|9894757": "2026-12-15T10:38:42.319003+00:00"
   },
   "news_seeded": true
 }
