@@ -27,7 +27,9 @@
     "2026-12-15T08:30:00-05:00|USD|Core PPI m/m": "2026-12-15T13:16:10.988635+00:00",
     "2026-12-15T08:30:00-05:00|USD|PPI m/m": "2026-12-15T13:16:10.988635+00:00",
     "2026-12-15T14:20:00-05:00|CAD|BOC Gov Macklem Speaks": "2026-12-15T19:09:37.744875+00:00",
-    "2026-12-16T02:00:00-05:00|GBP|CPI y/y": "2026-12-16T06:47:59.686696+00:00"
+    "2026-12-16T02:00:00-05:00|GBP|CPI y/y": "2026-12-16T06:47:59.686696+00:00",
+    "2026-12-16T03:30:00-05:00|EUR|German Flash Manufacturing PMI": "2026-12-16T08:28:04.890831+00:00",
+    "2026-12-16T03:30:00-05:00|EUR|German Flash Services PMI": "2026-12-16T08:28:04.890831+00:00"
   },
   "summaries": [
     "2026-12-07",
@@ -42,7 +44,6 @@
     "2026-12-16"
   ],
   "news": {
-    "InvestingLive|https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/": "2026-12-13T09:01:21.272104+00:00",
     "InvestingLive|https://investinglive.com/central-banks/snb-chair-schlegel-doesn-t-seem-to-be-in-a-hurry-to-move-away-from-zero-interest-rates/": "2026-12-13T10:17:14.462618+00:00",
     "FinancialJuice|9892110": "2026-12-13T14:21:51.312097+00:00",
     "FinancialJuice|9892111": "2026-12-13T14:28:23.976473+00:00",
@@ -1014,7 +1015,32 @@
     "FinancialJuice|9896337": "2026-12-16T07:00:37.618284+00:00",
     "FinancialJuice|9896336": "2026-12-16T07:00:37.618284+00:00",
     "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-16-december-10am-new-york-cut/": "2026-12-16T07:04:10.227499+00:00",
-    "FinancialJuice|9896369": "2026-12-16T07:22:49.985228+00:00"
+    "FinancialJuice|9896369": "2026-12-16T07:22:49.985228+00:00",
+    "FinancialJuice|9896411": "2026-12-16T08:28:04.890831+00:00",
+    "FinancialJuice|9896410": "2026-12-16T08:28:04.890831+00:00",
+    "FinancialJuice|9896409": "2026-12-16T08:28:04.890831+00:00",
+    "FinancialJuice|9896408": "2026-12-16T08:28:04.890831+00:00",
+    "FinancialJuice|9896403": "2026-12-16T08:28:04.890831+00:00",
+    "InvestingLive|https://investinglive.com/technical-analysis/prop-trading-nasdaq-today-as-an-early-major-bullish-reversal-may-be-in-play/": "2026-12-16T08:28:04.890831+00:00",
+    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-108/": "2026-12-16T08:28:04.890831+00:00",
+    "InvestingLive|https://investinglive.com/news/uk-inflation-comes-in-a-touch-softer-in-november-but-the-boe-is-unlikely-to-budge/": "2026-12-16T08:28:04.890831+00:00",
+    "FinancialJuice|9896428": "2026-12-16T08:31:36.365758+00:00",
+    "FinancialJuice|9896427": "2026-12-16T08:31:36.365758+00:00",
+    "FinancialJuice|9896426": "2026-12-16T08:31:36.365758+00:00",
+    "FinancialJuice|9896425": "2026-12-16T08:31:36.365758+00:00",
+    "FinancialJuice|9896446": "2026-12-16T08:34:07.564785+00:00",
+    "FinancialJuice|9896459": "2026-12-16T09:00:16.076634+00:00",
+    "FinancialJuice|9896458": "2026-12-16T09:00:16.076634+00:00",
+    "FinancialJuice|9896457": "2026-12-16T09:00:16.076634+00:00",
+    "FinancialJuice|9896470": "2026-12-16T09:02:16.907357+00:00",
+    "FinancialJuice|9896469": "2026-12-16T09:02:16.907357+00:00",
+    "FinancialJuice|9896468": "2026-12-16T09:02:16.907357+00:00",
+    "FinancialJuice|9896467": "2026-12-16T09:02:16.907357+00:00",
+    "InvestingLive|https://investinglive.com/stocks/european-stock-market-open-stocks-stay-on-the-defensive-despite-us-futures-bounce/": "2026-12-16T09:03:47.642704+00:00",
+    "InvestingLive|https://investinglive.com/news/french-economy-stumbles-further-in-december-as-services-activity-deteriorates-pmi-data/": "2026-12-16T09:03:47.642704+00:00",
+    "InvestingLive|https://investinglive.com/education/should-you-attempt-a-prop-trading-challenge-during-the-holiday-season/": "2026-12-16T09:03:47.642704+00:00",
+    "InvestingLive|https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/": "2026-12-16T09:03:47.642704+00:00",
+    "FinancialJuice|9896486": "2026-12-16T09:05:48.190293+00:00"
   },
   "news_seeded": true
 }
