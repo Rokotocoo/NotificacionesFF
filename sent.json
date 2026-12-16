@@ -31,7 +31,8 @@
     "2026-12-16T03:30:00-05:00|EUR|German Flash Manufacturing PMI": "2026-12-16T08:28:04.890831+00:00",
     "2026-12-16T03:30:00-05:00|EUR|German Flash Services PMI": "2026-12-16T08:28:04.890831+00:00",
     "2026-12-16T08:30:00-05:00|USD|Core Retail Sales m/m": "2026-12-16T13:28:25.551056+00:00",
-    "2026-12-16T08:30:00-05:00|USD|Retail Sales m/m": "2026-12-16T13:28:25.551056+00:00"
+    "2026-12-16T08:30:00-05:00|USD|Retail Sales m/m": "2026-12-16T13:28:25.551056+00:00",
+    "2026-12-16T16:45:00-05:00|NZD|GDP q/q": "2026-12-16T21:47:36.690042+00:00"
   },
   "summaries": [
     "2026-12-07",
@@ -46,15 +47,6 @@
     "2026-12-16"
   ],
   "news": {
-    "FinancialJuice|9892217": "2026-12-13T21:00:16.600449+00:00",
-    "InvestingLive|https://investinglive.com/forex/monday-open-indicative-forex-prices-14-december-2026-why-this-matters-to-prop-traders/": "2026-12-13T21:03:17.827054+00:00",
-    "FinancialJuice|9892232": "2026-12-13T21:21:54.858834+00:00",
-    "FinancialJuice|9892235": "2026-12-13T21:46:03.961087+00:00",
-    "FinancialJuice|9892234": "2026-12-13T21:46:03.961087+00:00",
-    "FinancialJuice|9892236": "2026-12-13T21:47:34.719565+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/": "2026-12-13T22:06:43.023375+00:00",
-    "InvestingLive|https://investinglive.com/stocks/oracle-earnings-are-the-most-important-event-next-week-as-the-market-focuses-on-data-center-capex/": "2026-12-13T22:06:43.023375+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/icymi-hsbc-drops-its-no-hike-fed-call-now-sees-a-25bp-rise-in-march-2027/": "2026-12-13T22:07:13.319484+00:00",
     "FinancialJuice|9892258": "2026-12-13T23:08:14.824802+00:00",
     "InvestingLive|https://investinglive.com/commodities/iran-claims-five-tankers-hit-hormuz-mines-us-denies-it-two-stories-for-oil-traders/": "2026-12-13T23:08:14.824802+00:00",
     "InvestingLive|https://investinglive.com/commodities/jefferies-wood-sees-gold-bottoming-near-3-500-as-central-banks-buy-675-tonnes/": "2026-12-13T23:08:14.824802+00:00",
@@ -1270,7 +1262,33 @@
     "FinancialJuice|9897507": "2026-12-16T20:22:22.469094+00:00",
     "FinancialJuice|9897523": "2026-12-16T20:45:56.700960+00:00",
     "FinancialJuice|9897535": "2026-12-16T20:51:57.705614+00:00",
-    "FinancialJuice|9897536": "2026-12-16T20:53:58.066417+00:00"
+    "FinancialJuice|9897536": "2026-12-16T20:53:58.066417+00:00",
+    "FinancialJuice|9897610": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897605": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897604": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897603": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897564": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897550": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897549": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897548": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897547": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897542": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897538": "2026-12-16T21:47:36.690042+00:00",
+    "FinancialJuice|9897537": "2026-12-16T21:47:36.690042+00:00",
+    "InvestingLive|https://investinglive.com/technical-analysis/audusd-falls-to-its-lowest-level-since-2025-nzdusd-trades-to-a-low-going-back-to-2009/": "2026-12-16T21:47:36.690042+00:00",
+    "InvestingLive|https://investinglive.com/news/new-zealand-q3-gdp-grows-just-0-3-half-the-rbnz-s-estimate-as-q2-is-revised-to-zero/": "2026-12-16T22:03:12.832283+00:00",
+    "InvestingLive|https://investinglive.com/news/investinglive-americas-fx-news-wrap-16-dec-nasdaq-rebounds-as-the-dollar-yields-and-oil-climb/": "2026-12-16T22:03:12.832283+00:00",
+    "InvestingLive|https://investinglive.com/stocks/broadcom-s-unnamed-fifth-ai-customer-may-have-just-been-revealed-its-spacex/": "2026-12-16T22:03:12.832283+00:00",
+    "InvestingLive|https://investinglive.com/news/new-zealand-gdp-preview-a-0-5-rise-may-still-fall-short-of-the-rbnz-s-estimate/": "2026-12-16T22:03:12.832283+00:00",
+    "FinancialJuice|9897633": "2026-12-16T22:05:43.969218+00:00",
+    "FinancialJuice|9897634": "2026-12-16T22:06:14.190859+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/": "2026-12-16T22:07:14.579367+00:00",
+    "FinancialJuice|9897635": "2026-12-16T22:07:44.677523+00:00",
+    "FinancialJuice|9897637": "2026-12-16T22:13:47.228143+00:00",
+    "FinancialJuice|9897636": "2026-12-16T22:13:47.228143+00:00",
+    "FinancialJuice|9897643": "2026-12-16T22:17:48.454743+00:00",
+    "FinancialJuice|9897642": "2026-12-16T22:17:48.454743+00:00",
+    "FinancialJuice|9897677": "2026-12-16T22:36:26.143480+00:00"
   },
   "news_seeded": true
 }
