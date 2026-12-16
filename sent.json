@@ -1,6 +1,5 @@
 {
   "alerts": {
-    "2026-12-07T23:30:00-05:00|AUD|RBA Press Conference": "2026-12-08T04:17:55.281791+00:00",
     "2026-12-08T20:00:00-05:00|NZD|Official Cash Rate": "2026-12-09T00:49:22.277116+00:00",
     "2026-12-08T20:00:00-05:00|NZD|RBNZ Monetary Policy Statement": "2026-12-09T00:49:22.277116+00:00",
     "2026-12-08T20:00:00-05:00|NZD|RBNZ Rate Statement": "2026-12-09T00:49:22.277116+00:00",
@@ -42,7 +41,6 @@
     "2026-12-15"
   ],
   "news": {
-    "InvestingLive|https://investinglive.com/central-banks/two-more-then-done-uob-lifts-its-fed-call-to-hikes-in-january-and-march-2027/": "2026-12-13T04:26:27.224420+00:00",
     "InvestingLive|https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/": "2026-12-13T09:01:21.272104+00:00",
     "InvestingLive|https://investinglive.com/central-banks/snb-chair-schlegel-doesn-t-seem-to-be-in-a-hurry-to-move-away-from-zero-interest-rates/": "2026-12-13T10:17:14.462618+00:00",
     "FinancialJuice|9892110": "2026-12-13T14:21:51.312097+00:00",
@@ -976,7 +974,15 @@
     "FinancialJuice|9896139": "2026-12-16T04:07:57.243304+00:00",
     "FinancialJuice|9896143": "2026-12-16T04:08:27.499751+00:00",
     "FinancialJuice|9896144": "2026-12-16T04:09:57.939102+00:00",
-    "FinancialJuice|9896145": "2026-12-16T04:12:29.097601+00:00"
+    "FinancialJuice|9896145": "2026-12-16T04:12:29.097601+00:00",
+    "FinancialJuice|9896208": "2026-12-16T05:07:52.876463+00:00",
+    "FinancialJuice|9896180": "2026-12-16T05:07:52.876463+00:00",
+    "FinancialJuice|9896179": "2026-12-16T05:07:52.876463+00:00",
+    "FinancialJuice|9896178": "2026-12-16T05:07:52.876463+00:00",
+    "FinancialJuice|9896170": "2026-12-16T05:07:52.876463+00:00",
+    "InvestingLive|https://investinglive.com/news/investinglive-asia-pacific-market-news-beijing-says-us-open-to-more-chip-sales/": "2026-12-16T05:07:52.876463+00:00",
+    "InvestingLive|https://investinglive.com/stock-market-update/china-says-trump-and-xi-agreed-to-cooperate-on-chips-but-the-details-are-missing/": "2026-12-16T05:07:52.876463+00:00",
+    "FinancialJuice|9896209": "2026-12-16T05:10:55.682410+00:00"
   },
   "news_seeded": true
 }
