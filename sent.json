@@ -31,7 +31,6 @@
     "2026-12-16T16:45:00-05:00|NZD|GDP q/q": "2026-12-16T21:47:36.690042+00:00"
   },
   "summaries": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
@@ -40,29 +39,10 @@
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "news": {
-    "FinancialJuice|9892617": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892612": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892611": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892610": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892609": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892608": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892607": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892606": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892597": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892594": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892593": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892592": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892591": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892590": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892589": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892588": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892587": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892560": "2026-12-14T07:06:18.401531+00:00",
-    "FinancialJuice|9892698": "2026-12-14T07:54:03.646357+00:00",
-    "FinancialJuice|9892699": "2026-12-14T07:55:34.095364+00:00",
     "FinancialJuice|9892825": "2026-12-14T09:39:48.349548+00:00",
     "FinancialJuice|9892814": "2026-12-14T09:39:48.349548+00:00",
     "FinancialJuice|9892813": "2026-12-14T09:39:48.349548+00:00",
@@ -1330,7 +1310,22 @@
     "FinancialJuice|9898248": "2026-12-17T06:33:35.749244+00:00",
     "FinancialJuice|9898245": "2026-12-17T06:33:35.749244+00:00",
     "FinancialJuice|9898235": "2026-12-17T06:33:35.749244+00:00",
-    "FinancialJuice|9898251": "2026-12-17T06:34:06.609940+00:00"
+    "FinancialJuice|9898251": "2026-12-17T06:34:06.609940+00:00",
+    "FinancialJuice|9898312": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898311": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898291": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898290": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898276": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898275": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898257": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898256": "2026-12-17T07:46:55.046158+00:00",
+    "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-17-december-10am-new-york-cut/": "2026-12-17T07:46:55.046158+00:00",
+    "FinancialJuice|9898328": "2026-12-17T08:01:00.207288+00:00",
+    "FinancialJuice|9898329": "2026-12-17T08:02:31.006749+00:00",
+    "InvestingLive|https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/": "2026-12-17T08:04:31.775340+00:00",
+    "InvestingLive|https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-continues-to-play-with-fire-ahead-of-the-boj/": "2026-12-17T08:04:31.775340+00:00",
+    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-109/": "2026-12-17T08:04:31.775340+00:00",
+    "InvestingLive|https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/": "2026-12-17T08:04:31.775340+00:00"
   },
   "news_seeded": true
 }
