@@ -1,8 +1,5 @@
 {
   "alerts": {
-    "2026-12-10T03:30:00-05:00|CHF|SNB Monetary Policy Assessment": "2026-12-10T08:17:29.565336+00:00",
-    "2026-12-10T03:30:00-05:00|CHF|SNB Policy Rate": "2026-12-10T08:17:29.565336+00:00",
-    "2026-12-10T04:00:00-05:00|CHF|SNB Press Conference": "2026-12-10T08:47:41.813644+00:00",
     "2026-12-10T08:30:00-05:00|USD|Core CPI m/m": "2026-12-10T13:23:35.542171+00:00",
     "2026-12-10T08:30:00-05:00|USD|Core CPI y/y": "2026-12-10T13:23:35.542171+00:00",
     "2026-12-10T08:30:00-05:00|USD|CPI m/m": "2026-12-10T13:23:35.542171+00:00",
@@ -45,20 +42,6 @@
     "2026-12-18"
   ],
   "news": {
-    "FinancialJuice|9894549": "2026-12-15T08:01:11.869297+00:00",
-    "FinancialJuice|9894548": "2026-12-15T08:01:11.869297+00:00",
-    "FinancialJuice|9894547": "2026-12-15T08:01:11.869297+00:00",
-    "FinancialJuice|9894546": "2026-12-15T08:01:11.869297+00:00",
-    "FinancialJuice|9894545": "2026-12-15T08:01:11.869297+00:00",
-    "FinancialJuice|9894544": "2026-12-15T08:01:11.869297+00:00",
-    "InvestingLive|https://investinglive.com/news/spain-november-final-cpi-4-0-vs-4-1-y-y-prelim/": "2026-12-15T08:03:13.403563+00:00",
-    "InvestingLive|https://investinglive.com/commodities/gold-chart-of-the-day-a-slight-bounce-today-but-not-much-to-shout-about/": "2026-12-15T08:03:13.403563+00:00",
-    "InvestingLive|https://investinglive.com/education/free-trading-webinar-tomorrow-on-barriers-final-call-for-registration/": "2026-12-15T08:03:13.403563+00:00",
-    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-107/": "2026-12-15T08:03:13.403563+00:00",
-    "InvestingLive|https://investinglive.com/news/uk-labour-market-continues-to-cool-but-data-concerns-linger/": "2026-12-15T08:03:13.403563+00:00",
-    "FinancialJuice|9894568": "2026-12-15T08:04:44.090543+00:00",
-    "FinancialJuice|9894598": "2026-12-15T08:44:57.333189+00:00",
-    "FinancialJuice|9894605": "2026-12-15T08:46:57.925443+00:00",
     "FinancialJuice|9894667": "2026-12-15T09:48:44.574752+00:00",
     "FinancialJuice|9894666": "2026-12-15T09:48:44.574752+00:00",
     "FinancialJuice|9894662": "2026-12-15T09:48:44.574752+00:00",
@@ -1429,7 +1412,18 @@
     "FinancialJuice|9900358": "2026-12-18T07:37:40.416106+00:00",
     "FinancialJuice|9900359": "2026-12-18T07:39:41.294224+00:00",
     "FinancialJuice|9900361": "2026-12-18T07:45:43.670551+00:00",
-    "FinancialJuice|9900360": "2026-12-18T07:45:43.670551+00:00"
+    "FinancialJuice|9900360": "2026-12-18T07:45:43.670551+00:00",
+    "FinancialJuice|9900392": "2026-12-18T08:48:32.499822+00:00",
+    "FinancialJuice|9900377": "2026-12-18T08:48:32.499822+00:00",
+    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-110/": "2026-12-18T08:48:32.499822+00:00",
+    "InvestingLive|https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/": "2026-12-18T08:48:32.499822+00:00",
+    "InvestingLive|https://investinglive.com/news/germany-consumer-sentiment-worsens-as-christmas-spending-fails-to-deliver/": "2026-12-18T08:48:32.499822+00:00",
+    "FinancialJuice|9900433": "2026-12-18T09:01:06.760344+00:00",
+    "FinancialJuice|9900435": "2026-12-18T09:02:37.208443+00:00",
+    "FinancialJuice|9900434": "2026-12-18T09:02:37.208443+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-as-the-very-thing-supporting-prices-also-caps-the-upside/": "2026-12-18T09:05:38.323279+00:00",
+    "FinancialJuice|9900449": "2026-12-18T09:09:09.214931+00:00",
+    "FinancialJuice|9900450": "2026-12-18T09:10:39.579666+00:00"
   },
   "news_seeded": true
 }
