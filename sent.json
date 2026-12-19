@@ -1,6 +1,5 @@
 {
   "alerts": {
-    "2026-12-11T14:00:00-05:00|USD|FOMC Member Waller Speaks": "2026-12-11T18:45:25.595605+00:00",
     "2026-12-14T08:30:00-05:00|CAD|CPI m/m": "2026-12-14T13:16:37.287191+00:00",
     "2026-12-14T08:30:00-05:00|CAD|Median CPI y/y": "2026-12-14T13:16:37.287191+00:00",
     "2026-12-14T08:30:00-05:00|CAD|Trimmed CPI y/y": "2026-12-14T13:16:37.287191+00:00",
@@ -39,27 +38,6 @@
     "2026-12-19"
   ],
   "news": {
-    "FinancialJuice|9897264": "2026-12-16T17:31:03.552336+00:00",
-    "FinancialJuice|9897267": "2026-12-16T17:33:04.867469+00:00",
-    "FinancialJuice|9897336": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897335": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897334": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897306": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897303": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897302": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897284": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897283": "2026-12-16T18:27:29.106814+00:00",
-    "InvestingLive|https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/": "2026-12-16T18:27:29.106814+00:00",
-    "InvestingLive|https://investinglive.com/stocks/bofa-highlights-three-things-to-watch-for-a-bottom-in-semiconductor-stocks/": "2026-12-16T18:27:29.106814+00:00",
-    "InvestingLive|https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/": "2026-12-16T18:27:29.106814+00:00",
-    "InvestingLive|https://investinglive.com/commodities/crude-oil-bounces-above-78-after-surprise-inventory-draw-can-buyers-clear-the-100-hour-ma/": "2026-12-16T18:27:29.106814+00:00",
-    "FinancialJuice|9897363": "2026-12-16T18:44:07.511143+00:00",
-    "FinancialJuice|9897368": "2026-12-16T18:45:38.281813+00:00",
-    "FinancialJuice|9897380": "2026-12-16T18:53:42.511049+00:00",
-    "FinancialJuice|9897379": "2026-12-16T18:53:42.511049+00:00",
-    "FinancialJuice|9897387": "2026-12-16T19:02:16.067696+00:00",
-    "FinancialJuice|9897386": "2026-12-16T19:02:16.067696+00:00",
-    "InvestingLive|https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-break-hourly-support-is-40-000-back-in-the-cards/": "2026-12-16T19:02:16.067696+00:00",
     "FinancialJuice|9897404": "2026-12-16T19:03:46.756694+00:00",
     "FinancialJuice|9897403": "2026-12-16T19:03:46.756694+00:00",
     "FinancialJuice|9897407": "2026-12-16T19:04:16.913074+00:00",
@@ -1025,7 +1003,15 @@
     "FinancialJuice|9901878": "2026-12-19T14:52:21.288131+00:00",
     "FinancialJuice|9901905": "2026-12-19T15:41:38.931848+00:00",
     "FinancialJuice|9901909": "2026-12-19T16:32:43.762857+00:00",
-    "FinancialJuice|9901908": "2026-12-19T16:32:43.762857+00:00"
+    "FinancialJuice|9901908": "2026-12-19T16:32:43.762857+00:00",
+    "FinancialJuice|9901929": "2026-12-19T18:12:42.523809+00:00",
+    "FinancialJuice|9901928": "2026-12-19T18:12:42.523809+00:00",
+    "FinancialJuice|9901935": "2026-12-19T18:15:13.746372+00:00",
+    "FinancialJuice|9901936": "2026-12-19T18:16:44.271909+00:00",
+    "FinancialJuice|9901938": "2026-12-19T18:18:45.021518+00:00",
+    "FinancialJuice|9901940": "2026-12-19T18:19:15.320223+00:00",
+    "FinancialJuice|9901943": "2026-12-19T18:50:56.700162+00:00",
+    "FinancialJuice|9901944": "2026-12-19T18:51:26.926135+00:00"
   },
   "news_seeded": true
 }
