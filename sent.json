@@ -27,7 +27,6 @@
     "2026-12-18T06:15:00-05:00|EUR|EU Economic Summit": "2026-12-18T11:03:58.847670+00:00"
   },
   "summaries": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -36,39 +35,10 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "news": {
-    "FinancialJuice|9896321": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896320": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896319": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896318": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896317": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896316": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896315": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896314": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896313": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896312": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896297": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896296": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896295": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896294": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896293": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896292": "2026-12-16T06:47:59.686696+00:00",
-    "InvestingLive|https://investinglive.com/education/what-will-drive-markets-this-week/": "2026-12-16T06:47:59.686696+00:00",
-    "InvestingLive|https://investinglive.com/stocks/s-p-500-futures-bounce-again-to-start-the-day-but-is-it-a-case-of-deja-vu/": "2026-12-16T06:47:59.686696+00:00",
-    "InvestingLive|https://investinglive.com/news/uk-inflation-to-offer-one-last-test-for-the-boe-before-tomorrow/": "2026-12-16T06:47:59.686696+00:00",
-    "FinancialJuice|9896340": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896334": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896333": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896332": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896335": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896331": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896339": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896338": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896337": "2026-12-16T07:00:37.618284+00:00",
-    "FinancialJuice|9896336": "2026-12-16T07:00:37.618284+00:00",
-    "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-16-december-10am-new-york-cut/": "2026-12-16T07:04:10.227499+00:00",
     "FinancialJuice|9896369": "2026-12-16T07:22:49.985228+00:00",
     "FinancialJuice|9896411": "2026-12-16T08:28:04.890831+00:00",
     "FinancialJuice|9896410": "2026-12-16T08:28:04.890831+00:00",
@@ -1246,7 +1216,9 @@
     "FinancialJuice|9901644": "2026-12-19T03:18:52.347005+00:00",
     "FinancialJuice|9901645": "2026-12-19T03:19:22.797475+00:00",
     "FinancialJuice|9901646": "2026-12-19T03:32:57.745275+00:00",
-    "FinancialJuice|9901688": "2026-12-19T04:55:38.501379+00:00"
+    "FinancialJuice|9901688": "2026-12-19T04:55:38.501379+00:00",
+    "FinancialJuice|9901727": "2026-12-19T06:31:14.282491+00:00",
+    "FinancialJuice|9901719": "2026-12-19T06:31:14.282491+00:00"
   },
   "news_seeded": true
 }
