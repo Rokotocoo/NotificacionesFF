@@ -38,16 +38,6 @@
     "2026-12-19"
   ],
   "news": {
-    "FinancialJuice|9898082": "2026-12-17T04:27:33.225529+00:00",
-    "FinancialJuice|9898048": "2026-12-17T04:27:33.225529+00:00",
-    "FinancialJuice|9898047": "2026-12-17T04:27:33.225529+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/preview-boj-set-to-raise-rates-to-1-5-on-friday-but-can-it-stop-the-yen-s-slide/": "2026-12-17T04:27:33.225529+00:00",
-    "InvestingLive|https://investinglive.com/stock-market-update/nikkei-jumps-more-than-2-as-chip-shares-rebound-but-foreign-investors-sell-korea/": "2026-12-17T04:27:33.225529+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/nab-now-sees-four-rba-rate-cuts-in-2027-starting-in-may-taking-the-cash-rate-to-3-85/": "2026-12-17T04:28:03.730679+00:00",
-    "FinancialJuice|9898090": "2026-12-17T04:43:43.536251+00:00",
-    "FinancialJuice|9898111": "2026-12-17T05:01:53.686523+00:00",
-    "FinancialJuice|9898112": "2026-12-17T05:02:24.104781+00:00",
-    "InvestingLive|https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/": "2026-12-17T05:02:54.485889+00:00",
     "FinancialJuice|9898138": "2026-12-17T05:03:55.113182+00:00",
     "FinancialJuice|9898137": "2026-12-17T05:03:55.113182+00:00",
     "FinancialJuice|9898136": "2026-12-17T05:03:55.113182+00:00",
@@ -891,7 +881,8 @@
     "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7087-vs-estimate-at-6-7241/": "2026-12-20T02:48:14.178591+00:00",
     "FinancialJuice|9902094": "2026-12-20T03:04:50.293217+00:00",
     "FinancialJuice|9902096": "2026-12-20T03:05:20.532921+00:00",
-    "FinancialJuice|9902095": "2026-12-20T03:05:20.532921+00:00"
+    "FinancialJuice|9902095": "2026-12-20T03:05:20.532921+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/preview-boj-set-to-raise-rates-to-1-5-on-friday-but-can-it-stop-the-yen-s-slide/": "2026-12-20T04:28:04.849716+00:00"
   },
   "news_seeded": true
 }
