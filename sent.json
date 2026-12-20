@@ -26,7 +26,6 @@
     "2026-12-18T06:15:00-05:00|EUR|EU Economic Summit": "2026-12-18T11:03:58.847670+00:00"
   },
   "summaries": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
@@ -35,24 +34,10 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "news": {
-    "FinancialJuice|9898312": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898311": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898291": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898290": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898276": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898275": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898257": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898256": "2026-12-17T07:46:55.046158+00:00",
-    "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-17-december-10am-new-york-cut/": "2026-12-17T07:46:55.046158+00:00",
-    "FinancialJuice|9898328": "2026-12-17T08:01:00.207288+00:00",
-    "FinancialJuice|9898329": "2026-12-17T08:02:31.006749+00:00",
-    "InvestingLive|https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/": "2026-12-17T08:04:31.775340+00:00",
-    "InvestingLive|https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-continues-to-play-with-fire-ahead-of-the-boj/": "2026-12-17T08:04:31.775340+00:00",
-    "InvestingLive|https://investinglive.com/news/what-are-the-main-events-for-today-109/": "2026-12-17T08:04:31.775340+00:00",
-    "InvestingLive|https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/": "2026-12-17T08:04:31.775340+00:00",
     "FinancialJuice|9898398": "2026-12-17T09:27:26.008429+00:00",
     "FinancialJuice|9898397": "2026-12-17T09:27:26.008429+00:00",
     "FinancialJuice|9898383": "2026-12-17T09:27:26.008429+00:00",
@@ -850,7 +835,9 @@
     "FinancialJuice|9902095": "2026-12-20T03:05:20.532921+00:00",
     "InvestingLive|https://investinglive.com/central-banks/preview-boj-set-to-raise-rates-to-1-5-on-friday-but-can-it-stop-the-yen-s-slide/": "2026-12-20T04:28:04.849716+00:00",
     "InvestingLive|https://investinglive.com/central-banks/the-boe-and-ecb-take-centre-stage-as-the-central-bank-bonanza-comes-back-into-focus-today/": "2026-12-20T06:07:50.029682+00:00",
-    "FinancialJuice|9902157": "2026-12-20T06:15:53.198111+00:00"
+    "FinancialJuice|9902157": "2026-12-20T06:15:53.198111+00:00",
+    "FinancialJuice|9902166": "2026-12-20T07:33:57.417586+00:00",
+    "InvestingLive|https://investinglive.com/education/this-trader-passed-a-prop-firm-challenge-and-lost-the-funded-account-within-two-weeks-what-went-wrong/": "2026-12-20T08:04:08.257154+00:00"
   },
   "news_seeded": true
 }
