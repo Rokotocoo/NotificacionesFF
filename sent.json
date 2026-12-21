@@ -38,21 +38,6 @@
     "2026-12-20"
   ],
   "news": {
-    "FinancialJuice|9900079": "2026-12-18T03:47:46.389487+00:00",
-    "FinancialJuice|9900056": "2026-12-18T03:47:46.389487+00:00",
-    "FinancialJuice|9900055": "2026-12-18T03:47:46.389487+00:00",
-    "FinancialJuice|9900054": "2026-12-18T03:47:46.389487+00:00",
-    "FinancialJuice|9900053": "2026-12-18T03:47:46.389487+00:00",
-    "FinancialJuice|9900052": "2026-12-18T03:47:46.389487+00:00",
-    "FinancialJuice|9900042": "2026-12-18T03:47:46.389487+00:00",
-    "FinancialJuice|9900040": "2026-12-18T03:47:46.389487+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/": "2026-12-18T03:47:46.389487+00:00",
-    "InvestingLive|https://investinglive.com/news/japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildup/": "2026-12-18T03:47:46.389487+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/": "2026-12-18T03:47:46.389487+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/bank-of-japan-raises-interest-rates-to-1-50-as-widely-expected/": "2026-12-18T03:47:46.389487+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/ecb-raises-rates-to-2-75-why-its-own-forecasts-leave-room-for-one-more-hike/": "2026-12-18T03:47:46.389487+00:00",
-    "InvestingLive|https://investinglive.com/commodities/goldman-sees-brent-averaging-7-above-us-oil-in-2027-as-shipping-costs-stay-high/": "2026-12-18T04:00:26.241979+00:00",
-    "InvestingLive|https://investinglive.com/central-banks/why-is-the-yen-still-weak-when-japan-keeps-raising-interest-rates/": "2026-12-18T04:00:26.241979+00:00",
     "FinancialJuice|9900135": "2026-12-18T05:27:52.982308+00:00",
     "InvestingLive|https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/": "2026-12-18T05:27:52.982308+00:00",
     "FinancialJuice|9900192": "2026-12-18T05:37:56.251996+00:00",
@@ -437,7 +422,17 @@
     "InvestingLive|https://investinglive.com/central-banks/china-holds-lending-rates-for-19th-month-but-the-overnight-rate-is-now-the-one-to-watch/": "2026-12-21T02:11:03.851460+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7083-vs-estimate-at-6-7104/": "2026-12-21T02:11:03.851460+00:00",
     "InvestingLive|https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7060-vs-estimate-at-6-7015/": "2026-12-21T02:11:34.131116+00:00",
-    "FinancialJuice|9902632": "2026-12-21T03:00:57.352057+00:00"
+    "FinancialJuice|9902632": "2026-12-21T03:00:57.352057+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/": "2026-12-21T03:55:04.133681+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/": "2026-12-21T03:55:04.133681+00:00",
+    "InvestingLive|https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/": "2026-12-21T03:55:04.133681+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/": "2026-12-21T03:55:34.431534+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/": "2026-12-21T03:55:34.431534+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/bank-of-japan-raises-interest-rates-to-1-50-as-widely-expected/": "2026-12-21T03:55:34.431534+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/ecb-raises-rates-to-2-75-why-its-own-forecasts-leave-room-for-one-more-hike/": "2026-12-21T03:55:34.431534+00:00",
+    "InvestingLive|https://investinglive.com/central-banks/why-is-the-yen-still-weak-when-japan-keeps-raising-interest-rates/": "2026-12-21T04:01:05.876271+00:00",
+    "InvestingLive|https://investinglive.com/commodities/gold-copper-and-power-3-commodity-calls-from-goldman-s-desk-as-ai-and-the-fed-collide/": "2026-12-21T04:05:36.965617+00:00",
+    "InvestingLive|https://investinglive.com/commodities/ubs-sees-copper-at-15-500-by-end-2027-as-grid-and-ai-demand-outpace-supply/": "2026-12-21T04:05:36.965617+00:00"
   },
   "news_seeded": true
 }
