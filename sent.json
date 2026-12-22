@@ -1,9 +1,5 @@
 {
   "alerts": {
-    "2026-12-14T08:30:00-05:00|CAD|CPI m/m": "2026-12-14T13:16:37.287191+00:00",
-    "2026-12-14T08:30:00-05:00|CAD|Median CPI y/y": "2026-12-14T13:16:37.287191+00:00",
-    "2026-12-14T08:30:00-05:00|CAD|Trimmed CPI y/y": "2026-12-14T13:16:37.287191+00:00",
-    "2026-12-14T08:30:00-05:00|CAD|Common CPI y/y": "2026-12-14T13:16:37.287191+00:00",
     "2026-12-15T02:00:00-05:00|GBP|Unemployment Rate": "2026-12-15T06:47:08.655314+00:00",
     "2026-12-15T02:00:00-05:00|GBP|Average Earnings Index 3m/y": "2026-12-15T06:47:08.655314+00:00",
     "2026-12-15T08:30:00-05:00|USD|Core PPI m/m": "2026-12-15T13:16:10.988635+00:00",
@@ -38,11 +34,6 @@
     "2026-12-22"
   ],
   "news": {
-    "FinancialJuice|9901837": "2026-12-19T13:12:03.636234+00:00",
-    "FinancialJuice|9901858": "2026-12-19T13:25:44.966241+00:00",
-    "FinancialJuice|9901862": "2026-12-19T13:33:51.102899+00:00",
-    "FinancialJuice|9901861": "2026-12-19T13:33:51.102899+00:00",
-    "FinancialJuice|9901871": "2026-12-19T13:58:09.853148+00:00",
     "FinancialJuice|9901886": "2026-12-19T14:52:21.288131+00:00",
     "FinancialJuice|9901878": "2026-12-19T14:52:21.288131+00:00",
     "FinancialJuice|9901905": "2026-12-19T15:41:38.931848+00:00",
@@ -462,7 +453,35 @@
     "InvestingLive|https://investinglive.com/education/market-playbook-what-traders-need-to-know-about-year-end-window-dressing/": "2026-12-22T10:03:16.871069+00:00",
     "InvestingLive|https://investinglive.com/commodities/gold-futures-analysis-today-why-a-bearish-market-could-still-trap-prop-traders-near-3-605/": "2026-12-22T10:03:16.871069+00:00",
     "FinancialJuice|9904521": "2026-12-22T11:41:44.774694+00:00",
-    "FinancialJuice|9904577": "2026-12-22T12:04:01.261850+00:00"
+    "FinancialJuice|9904577": "2026-12-22T12:04:01.261850+00:00",
+    "FinancialJuice|9904653": "2026-12-22T13:28:50.747055+00:00",
+    "FinancialJuice|9904652": "2026-12-22T13:28:50.747055+00:00",
+    "FinancialJuice|9904651": "2026-12-22T13:28:50.747055+00:00",
+    "FinancialJuice|9904650": "2026-12-22T13:28:50.747055+00:00",
+    "FinancialJuice|9904634": "2026-12-22T13:28:50.747055+00:00",
+    "FinancialJuice|9904633": "2026-12-22T13:28:50.747055+00:00",
+    "FinancialJuice|9904678": "2026-12-22T13:31:22.488459+00:00",
+    "FinancialJuice|9904679": "2026-12-22T13:32:53.227758+00:00",
+    "FinancialJuice|9904700": "2026-12-22T13:36:55.362124+00:00",
+    "FinancialJuice|9904701": "2026-12-22T13:42:58.663935+00:00",
+    "FinancialJuice|9904713": "2026-12-22T13:52:33.778601+00:00",
+    "FinancialJuice|9904715": "2026-12-22T13:59:07.075824+00:00",
+    "FinancialJuice|9904714": "2026-12-22T13:59:07.075824+00:00",
+    "FinancialJuice|9904717": "2026-12-22T14:00:37.979967+00:00",
+    "FinancialJuice|9904716": "2026-12-22T14:00:37.979967+00:00",
+    "FinancialJuice|9904719": "2026-12-22T14:01:08.356341+00:00",
+    "FinancialJuice|9904718": "2026-12-22T14:01:08.356341+00:00",
+    "FinancialJuice|9904721": "2026-12-22T14:02:39.119426+00:00",
+    "FinancialJuice|9904720": "2026-12-22T14:02:39.119426+00:00",
+    "InvestingLive|https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/": "2026-12-22T14:03:09.382735+00:00",
+    "InvestingLive|https://investinglive.com/technical-analysis/morning-kickstart-nasdaq-futures-tumble-as-congress-passes-tighter-chip-export-controls/": "2026-12-22T14:03:09.382735+00:00",
+    "InvestingLive|https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/": "2026-12-22T14:03:09.382735+00:00",
+    "FinancialJuice|9904739": "2026-12-22T14:06:41.043228+00:00",
+    "FinancialJuice|9904740": "2026-12-22T14:07:11.357445+00:00",
+    "FinancialJuice|9904742": "2026-12-22T14:08:42.173195+00:00",
+    "FinancialJuice|9904741": "2026-12-22T14:08:42.173195+00:00",
+    "FinancialJuice|9904743": "2026-12-22T14:12:44.565411+00:00",
+    "FinancialJuice|9904747": "2026-12-22T14:16:46.732172+00:00"
   },
   "news_seeded": true
 }
