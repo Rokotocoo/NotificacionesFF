@@ -26,7 +26,6 @@
     "2026-12-18T06:15:00-05:00|EUR|EU Economic Summit": "2026-12-18T11:03:58.847670+00:00"
   },
   "summaries": [
-    "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
@@ -35,11 +34,10 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "news": {
-    "FinancialJuice|9901727": "2026-12-19T06:31:14.282491+00:00",
-    "FinancialJuice|9901719": "2026-12-19T06:31:14.282491+00:00",
     "FinancialJuice|9901780": "2026-12-19T09:51:31.728904+00:00",
     "FinancialJuice|9901801": "2026-12-19T11:31:50.652681+00:00",
     "FinancialJuice|9901837": "2026-12-19T13:12:03.636234+00:00",
@@ -418,7 +416,38 @@
     "FinancialJuice|9904169": "2026-12-22T05:24:33.156339+00:00",
     "FinancialJuice|9904168": "2026-12-22T05:24:33.156339+00:00",
     "FinancialJuice|9904167": "2026-12-22T05:24:33.156339+00:00",
-    "FinancialJuice|9904205": "2026-12-22T05:50:44.702346+00:00"
+    "FinancialJuice|9904205": "2026-12-22T05:50:44.702346+00:00",
+    "FinancialJuice|9904255": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904254": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904253": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904252": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904251": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904245": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904244": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904243": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904242": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904240": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904239": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904238": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904237": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904236": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904235": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904234": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904233": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904206": "2026-12-22T06:41:15.838981+00:00",
+    "InvestingLive|https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/": "2026-12-22T06:41:15.838981+00:00",
+    "FinancialJuice|9904269": "2026-12-22T06:48:49.495243+00:00",
+    "FinancialJuice|9904270": "2026-12-22T06:56:52.833567+00:00",
+    "FinancialJuice|9904274": "2026-12-22T07:00:54.415737+00:00",
+    "FinancialJuice|9904273": "2026-12-22T07:00:54.415737+00:00",
+    "FinancialJuice|9904272": "2026-12-22T07:00:54.415737+00:00",
+    "FinancialJuice|9904271": "2026-12-22T07:00:54.415737+00:00",
+    "InvestingLive|https://investinglive.com/news/uk-q3-final-gdp-0-6-vs-0-7-q-q-prelim/": "2026-12-22T07:02:55.447143+00:00",
+    "InvestingLive|https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/": "2026-12-22T07:02:55.447143+00:00",
+    "InvestingLive|https://investinglive.com/orders/fx-option-expiries-for-22-december-10am-new-york-cut/": "2026-12-22T07:02:55.447143+00:00",
+    "FinancialJuice|9904275": "2026-12-22T07:04:56.222767+00:00",
+    "FinancialJuice|9904290": "2026-12-22T07:05:26.465136+00:00",
+    "FinancialJuice|9904296": "2026-12-22T07:21:32.522259+00:00"
   },
   "news_seeded": true
 }
